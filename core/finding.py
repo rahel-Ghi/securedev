@@ -18,3 +18,4 @@ class Finding(BaseModel):
     location: str          # file:line, package, or URL
     cve: str | None = None
     fingerprint: str = ""
+    risk: float = 0.0

@@ -4,6 +4,7 @@ from pathlib import Path
 
 from core.config import load_config
 from core.orchestrator import run_scan
+from core.report import write_csv, write_html
 
 
 def main(argv=None) -> int:
@@ -18,6 +19,8 @@ def main(argv=None) -> int:
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(result.model_dump_json(indent=2), encoding="utf-8")
+    write_csv(result, out.with_suffix(".csv"))
+    write_html(result, out.with_suffix(".html"), args.target)
 
     print(
         f"findings: {len(result.findings)}, "
@@ -27,6 +30,7 @@ def main(argv=None) -> int:
     print("GATE:", "PASSED" if result.gate.passed else "FAILED")
     for reason in result.gate.reasons:
         print(" -", reason)
+    print(f"reports: {out.parent}/ (json, csv, html)")
     return 0 if result.gate.passed else 1
 
 
