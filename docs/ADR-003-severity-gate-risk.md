@@ -35,7 +35,13 @@ inside each plug-in, so the core never sees tool-specific names.
 | Hadolint | warning | medium |
 | Hadolint | info | low |
 | Hadolint | style | info |
+| ZAP | riskcode 3 / 2 / 1 / 0 | high / medium / low / info |
 | Gitleaks | (no levels) | high, with category "secret" |
+
+ZAP reports one entry per kind of problem, with a list of URLs where it was
+found. The ZAP plug-in creates one Finding per URL, so the location says where
+the problem is. ZAP's `pluginid` is not unique (for example 90004 is used by
+two different alerts, the two 90004 rows stay separate (90004-2 and 90004-3) ), so the plug-in uses `alertRef` as the rule.
 
 Trivy's UNKNOWN is mapped to info, so a finding without a rating never
 blocks a build. Gitleaks does not rate its findings, so every leak is treated
@@ -124,3 +130,7 @@ Costs and known weaknesses:
 - Thresholds that are too strict make developers ignore the gate, and
   thresholds that are too loose let problems through. The right values depend
   on the project, so the experiments (E1-E4) should be used to check them.
+  - The ZAP baseline scan is passive: it finds missing security headers and weak
+  settings but does not attack the application. Finding problems like
+  injection needs ZAP's active (full) scan. ZAP's results also vary a little
+  between runs, because the crawl is limited to one minute.
