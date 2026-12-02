@@ -1,10 +1,12 @@
 import argparse
+import json
 import sys
 from pathlib import Path
 
 from core.config import load_config
 from core.orchestrator import run_scan
 from core.report import write_csv, write_html
+from core.summary import format_table, summarize
 
 
 def main(argv=None) -> int:
@@ -22,6 +24,11 @@ def main(argv=None) -> int:
     write_csv(result, out.with_suffix(".csv"))
     write_html(result, out.with_suffix(".html"), args.target)
 
+    summary = summarize(result.findings)
+    out.with_suffix(".summary.json").write_text(
+        json.dumps(summary, indent=2), encoding="utf-8"
+    )
+
     print(
         f"findings: {len(result.findings)}, "
         f"duplicates removed: {result.duplicates_removed}, "
@@ -32,6 +39,8 @@ def main(argv=None) -> int:
         state = "ok" if s.ok else "FAILED"
         print(f"  {s.scanner:<10} {s.findings:>4} findings  {s.seconds:>7.2f}s  {state}")
     print(f"total time: {result.total_seconds}s")
+    print("summary (after deduplication):")
+    print(format_table(summary))
     print("GATE:", "PASSED" if result.gate.passed else "FAILED")
     for reason in result.gate.reasons:
         print(" -", reason)

@@ -5,7 +5,7 @@ from pathlib import Path
 from jinja2 import Environment
 
 from core.orchestrator import RunResult
-
+from core.summary import summarize
 SEVERITY_ORDER = ["critical", "high", "medium", "low", "info"]
 
 HTML_TEMPLATE = """<!doctype html>
@@ -53,7 +53,13 @@ HTML_TEMPLATE = """<!doctype html>
 <p class="muted">
   {% for s in order %}{{ s }}: {{ counts.get(s, 0) }}{% if not loop.last %} &middot; {% endif %}{% endfor %}
 </p>
-
+<h2>Summary per tool</h2>
+<table>
+  <tr><th>Tool</th><th>Category</th><th>Total</th>{% for s in order %}<th>{{ s }}</th>{% endfor %}</tr>
+  {% for tool, row in summary.by_tool|dictsort %}
+  <tr><td>{{ tool }}</td><td>{{ row.category }}</td><td>{{ row.total }}</td>{% for s in order %}<td>{{ row[s] }}</td>{% endfor %}</tr>
+  {% endfor %}
+</table>
 {% if result.failures %}
 <h2>Scanner failures</h2>
 <ul>{% for f in result.failures %}<li><strong>{{ f.scanner }}</strong>: {{ f.error }}</li>{% endfor %}</ul>
@@ -100,5 +106,6 @@ def write_html(result: RunResult, path: Path, target: str = "") -> None:
         target=target,
         order=SEVERITY_ORDER,
         counts=Counter(f.severity.value for f in result.findings),
+        summary=summarize(result.findings),
     )
     Path(path).write_text(page, encoding="utf-8")
