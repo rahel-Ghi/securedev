@@ -27,6 +27,11 @@ def main(argv=None) -> int:
         f"duplicates removed: {result.duplicates_removed}, "
         f"failures: {len(result.failures)}"
     )
+    print("scanners:")
+    for s in result.stats:
+        state = "ok" if s.ok else "FAILED"
+        print(f"  {s.scanner:<10} {s.findings:>4} findings  {s.seconds:>7.2f}s  {state}")
+    print(f"total time: {result.total_seconds}s")
     print("GATE:", "PASSED" if result.gate.passed else "FAILED")
     for reason in result.gate.reasons:
         print(" -", reason)
