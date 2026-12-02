@@ -1,4 +1,5 @@
 from pathlib import Path
+from typing import Any
 
 import yaml
 from pydantic import BaseModel
@@ -8,6 +9,8 @@ class ScannerConfig(BaseModel):
     enabled: bool = True
     # If set, this scanner uses it instead of the target given on the command line
     target: str | None = None
+    # Extra settings for this scanner (for example Semgrep rulesets)
+    options: dict[str, Any] = {}
 
 
 class GateConfig(BaseModel):
@@ -25,6 +28,10 @@ class Config(BaseModel):
     def target_for(self, name: str, default: str) -> str:
         cfg = self.scanners.get(name)
         return cfg.target if cfg and cfg.target else default
+
+    def options_for(self, name: str) -> dict[str, Any]:
+        cfg = self.scanners.get(name)
+        return cfg.options if cfg else {}
 
 
 def load_config(path: str | Path) -> Config:

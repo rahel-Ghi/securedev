@@ -9,6 +9,7 @@ from core.plugin import Scanner
 from plugins.gitleaks import ScannerError
 
 IMAGE = "semgrep/semgrep:1.186.0"
+DEFAULT_RULES = ["p/python"]
 
 SEVERITY_MAP = {
     "ERROR": Severity.HIGH,
@@ -21,13 +22,20 @@ class SemgrepScanner(Scanner):
     name = "semgrep"
 
     def run(self, target: str, timeout: int = 600) -> str:
+        rules = self.options.get("rules") or DEFAULT_RULES
+        if isinstance(rules, str):
+            rules = [rules]
+        config_args = []
+        for rule in rules:
+            config_args += ["--config", str(rule)]
+
         with tempfile.TemporaryDirectory() as out_dir:
             cmd = [
                 "docker", "run", "--rm",
                 "-v", f"{Path(target).resolve()}:/src",
                 "-v", f"{out_dir}:/out",
                 IMAGE, "semgrep", "scan",
-                "--config", "p/python",
+                *config_args,
                 "--json", "--output", "/out/report.json",
                 "--metrics=off", "--quiet",
                 "--exclude", ".venv",

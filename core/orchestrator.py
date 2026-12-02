@@ -46,7 +46,7 @@ def run_scan(target: str, config: Config, available=None) -> RunResult:
             continue
         scanner_started = time.perf_counter()
         try:
-            scanner = cls()
+            scanner = cls(config.options_for(name))
             found = scanner.parse(scanner.run(config.target_for(name, target)))
             findings.extend(found)
             stats.append(
