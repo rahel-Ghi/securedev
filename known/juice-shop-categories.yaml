@@ -1,0 +1,22 @@
+# Ground truth, level A: Juice Shop challenge categories (v20.5.0, 118 challenges).
+# "classes" = which scanner classes could find this kind of flaw in principle.
+# An empty list means the flaw is mostly business logic that scanners cannot judge.
+# Decided BEFORE looking at the detection results.
+source: samples/juice-shop/data/static/challenges.yml
+categories:
+  Sensitive Data Exposure:    {challenges: 17, classes: [secret, dynamic]}
+  Injection:                  {challenges: 14, classes: [code, dynamic]}
+  Broken Access Control:      {challenges: 13, classes: []}
+  Improper Input Validation:  {challenges: 12, classes: []}
+  Broken Authentication:      {challenges: 10, classes: []}
+  XSS:                        {challenges: 9,  classes: [code, dynamic]}
+  Vulnerable Components:      {challenges: 9,  classes: [dependency]}
+  Miscellaneous:              {challenges: 6,  classes: []}
+  Security Misconfiguration:  {challenges: 5,  classes: [dynamic, dockerfile]}
+  Cryptographic Issues:       {challenges: 5,  classes: [code]}
+  Observability Failures:     {challenges: 4,  classes: []}
+  Broken Anti Automation:     {challenges: 4,  classes: []}
+  Security through Obscurity: {challenges: 3,  classes: []}
+  Insecure Deserialization:   {challenges: 3,  classes: [code]}
+  Unvalidated Redirects:      {challenges: 2,  classes: [code]}
+  XXE:                        {challenges: 2,  classes: [code]}
