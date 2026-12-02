@@ -6,6 +6,8 @@ from pydantic import BaseModel
 
 class ScannerConfig(BaseModel):
     enabled: bool = True
+    # If set, this scanner uses it instead of the target given on the command line
+    target: str | None = None
 
 
 class GateConfig(BaseModel):
@@ -19,6 +21,10 @@ class Config(BaseModel):
 
     def enabled_scanners(self) -> list[str]:
         return [name for name, cfg in self.scanners.items() if cfg.enabled]
+
+    def target_for(self, name: str, default: str) -> str:
+        cfg = self.scanners.get(name)
+        return cfg.target if cfg and cfg.target else default
 
 
 def load_config(path: str | Path) -> Config:
