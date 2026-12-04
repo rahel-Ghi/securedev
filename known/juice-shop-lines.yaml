@@ -1,0 +1,39 @@
+# Ground truth, level B: specific vulnerable lines in OWASP Juice Shop v20.5.0.
+# Official items come from the "vuln-code-snippet vuln-line" marks in Juice Shop's own source.
+# Manual items were found by reading the code. They are labelled source: manual.
+# Written and committed BEFORE any detection results were compared.
+# classes = which scanner class could find it by looking at this file:
+#   code = Semgrep, secret = Gitleaks. An empty list = business logic, out of scope.
+# Matching rule: a finding of the right class located in the SAME FILE counts as detected.
+items:
+  # ---- in scope, official marks ----
+  - {id: sqli-login,          file: routes/login.ts,                                       line: 34,  source: official, classes: [code]}
+  - {id: sqli-search,         file: routes/search.ts,                                      line: 23,  source: official, classes: [code]}
+  - {id: nosql-review-filter, file: routes/updateProductReviews.ts,                        line: 18,  source: official, classes: [code]}
+  - {id: nosql-review-multi,  file: routes/updateProductReviews.ts,                        line: 20,  source: official, classes: [code]}
+  - {id: xss-search-desc,     file: frontend/src/app/search-result/search-result.component.ts, line: 113, source: official, classes: [code]}
+  - {id: xss-search-value,    file: frontend/src/app/search-result/search-result.component.ts, line: 146, source: official, classes: [code]}
+  - {id: redirect-includes,   file: lib/insecurity.ts,                                     line: 136, source: official, classes: [code]}
+  # ---- in scope, manual ----
+  - {id: secret-rsa-key,      file: lib/insecurity.ts,                                     line: 21,  source: manual,   classes: [secret]}
+  - {id: secret-hmac,         file: lib/insecurity.ts,                                     line: 42,  source: manual,   classes: [secret]}
+  # ---- real flaws, business logic, out of scope ----
+  - {id: logic-chat-discount, file: routes/chat.ts,                                        line: 180, source: official, classes: []}
+  - {id: logic-chat-coupon,   file: routes/chat.ts,                                        line: 185, source: official, classes: []}
+  - {id: logic-passkey-key,   file: routes/passkey.ts,                                     line: 142, source: official, classes: []}
+  - {id: logic-passkey-login, file: routes/passkey.ts,                                     line: 222, source: official, classes: []}
+  - {id: logic-review-user,   file: routes/updateProductReviews.ts,                        line: 16,  source: official, classes: []}
+  - {id: data-redirect-1,     file: lib/insecurity.ts,                                     line: 124, source: official, classes: []}
+  - {id: data-redirect-2,     file: lib/insecurity.ts,                                     line: 125, source: official, classes: []}
+  - {id: data-redirect-3,     file: lib/insecurity.ts,                                     line: 126, source: official, classes: []}
+  - {id: route-administration, file: frontend/src/app/app.routing.ts,                      line: 80,  source: official, classes: []}
+  - {id: route-score-board,   file: frontend/src/app/app.routing.ts,                       line: 187, source: official, classes: []}
+  - {id: route-web3-sandbox,  file: frontend/src/app/app.routing.ts,                       line: 245, source: official, classes: []}
+  - {id: route-token-matcher, file: frontend/src/app/app.routing.ts,                       line: 267, source: official, classes: []}
+  - {id: route-obfuscated,    file: frontend/src/app/app.routing.ts,                       line: 306, source: official, classes: []}
+
+# Marked lines that are NOT vulnerabilities (not counted anywhere):
+excluded:
+  - {file: lib/codingChallenges.ts, lines: [77, 83], reason: code that reads the marks}
+  - {file: frontend/src/app/Services/vuln-lines.service.spec.ts, lines: [3], reason: test file}
+  - {file: "frontend/src/app/coding-challenge-page/components/coding-challenge-find-it/*", lines: 2, reason: "UI of the coding-challenge page; content not yet inspected"}
