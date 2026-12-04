@@ -2,6 +2,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
+from core.groundtruth import evaluate, format_truth, load_truth
 
 from core.config import load_config
 from core.orchestrator import run_scan
@@ -14,6 +15,7 @@ def main(argv=None) -> int:
     p.add_argument("target")
     p.add_argument("--config", default="config.yaml")
     p.add_argument("--out", default="results/report.json")
+    p.add_argument("--truth", default=None)
     args = p.parse_args(argv)
 
     result = run_scan(args.target, load_config(args.config))
@@ -41,6 +43,13 @@ def main(argv=None) -> int:
     print(f"total time: {result.total_seconds}s")
     print("summary (after deduplication):")
     print(format_table(summary))
+    if args.truth:
+        truth_result = evaluate(result.findings, load_truth(args.truth))
+        print("known vulnerabilities (ground truth):")
+        print(format_truth(truth_result))
+        out.with_suffix(".truth.json").write_text(
+            json.dumps(truth_result, indent=2), encoding="utf-8"
+        )
     print("GATE:", "PASSED" if result.gate.passed else "FAILED")
     for reason in result.gate.reasons:
         print(" -", reason)
