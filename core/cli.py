@@ -32,7 +32,8 @@ def main(argv=None) -> int:
     )
 
     print(
-        f"findings: {len(result.findings)}, "
+        f"findings: {len(result.findings)} after deduplication "
+         f"({len(result.findings) + result.duplicates_removed} before), "
         f"duplicates removed: {result.duplicates_removed}, "
         f"failures: {len(result.failures)}"
     )

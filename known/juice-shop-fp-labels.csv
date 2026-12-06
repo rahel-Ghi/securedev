@@ -1,0 +1,51 @@
+﻿tool;category;severity;rule;location;cve;verdict;note
+gitleaks;secret;high;jwt;test/api/user.test.ts:280;;fp;expired 2019 JWT test fixture
+gitleaks;secret;high;generic-api-key;test/api/2fa.test.ts:352;;fp;TOTP seed for throwaway user created inside the test
+gitleaks;secret;high;generic-api-key;test/api/data-export.test.ts:53;;real;working password of built-in app user (base64 of reversed email)
+gitleaks;secret;high;generic-api-key;test/api/2fa.test.ts:182;;fp;TOTP seed for throwaway user created inside the test (same value as line 352)
+gitleaks;secret;high;private-key;lib/insecurity.ts:21;;real;RSA private key used by app to sign tokens
+gitleaks;secret;high;private-key;infrastructure/terraform/networking.tf:171;;real;same app signing key as insecurity.ts:21, leaked in terraform file
+gitleaks;secret;high;jwt;test/cypress/e2e/forgedJwt.spec.ts:38;;real;RS256 token signed with leaked key, no expiry, test expects app to accept it
+gitleaks;secret;high;generic-api-key;test/api/2fa.test.ts:257;;fp;TOTP seed in a test expecting 401, throwaway user
+gitleaks;secret;high;jwt;test/cypress/e2e/forgedJwt.spec.ts:7;;fp;unsigned alg=none token, attack payload with no secret in it
+gitleaks;secret;high;generic-api-key;test/api/feedback.test.ts:143;;real;working password of built-in user, login to existing account
+hadolint;dockerfile;low;DL3059;Dockerfile:10;;real;consecutive RUN lines
+hadolint;dockerfile;low;DL3059;Dockerfile:8;;real;consecutive RUN lines
+hadolint;dockerfile;medium;DL3006;Dockerfile:23;;real;FROM has no tag or digest (defaults to latest); version only in image name
+hadolint;dockerfile;low;DL3059;Dockerfile:13;;real;consecutive RUN lines
+hadolint;dockerfile;low;DL3059;Dockerfile:11;;real;consecutive RUN lines
+hadolint;dockerfile;low;DL3059;Dockerfile:14;;real;consecutive Run lines
+hadolint;dockerfile;low;DL3059;Dockerfile:6;;real;consecutive RUN lines
+hadolint;dockerfile;low;DL3059;Dockerfile:12;;real;consecutive RUN lines
+hadolint;dockerfile;low;DL3059;Dockerfile:7;;real;consecutive RUN lines
+hadolint;dockerfile;low;DL3059;Dockerfile:21;;real;consecutive RUN lines
+semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection;data/static/codefixes/unionSqlInjectionChallenge_3.ts:10;;fp;SQL concat present but unreachable: apple||orange check always returns 400;
+semgrep;code;medium;javascript.jsonwebtoken.security.jwt-hardcode.hardcoded-jwt-secret;lib/insecurity.ts:54;;real;jwt.sign uses hard-coded privateKey constant (line 21)
+semgrep;code;medium;javascript.express.security.audit.express-open-redirect.express-open-redirect;routes/redirect.ts:18;;real;redirect target from query, only guarded by includes()-based allowlist
+semgrep;code;medium;javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing;server.ts:296;;real;serveIndex enables directory listing of /.well-known
+semgrep;code;medium;javascript.express.security.audit.express-res-sendfile.express-res-sendfile;routes/keyServer.ts:14;;unsure;slash check blocks ../ traversal, but visitor can fetch any key file in folder
+semgrep;code;high;javascript.lang.security.audit.code-string-concat.code-string-concat;routes/userProfile.ts:65;;real;username substring passed to eval(), user-controlled code execution
+semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection;routes/search.ts:23;;real;search text interpolated into SQL, only length-capped, no sanitising
+semgrep;code;medium;javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing;server.ts:300;;real;serveIndex enables directory listing of /encryptionkeys
+semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection;routes/login.ts:34;;real;email from request body interpolated into SQL, no sanitising (password part is hashed)
+semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection;data/static/codefixes/dbSchemaChallenge_1.ts:5;;real;search text concatenated into SQL, only length-capped, no check blocks it
+trivy;dependency;high;CVE-2026-26960;package-lock.json:tar@6.2.1;CVE-2026-26960;;real;node-tar up to 7.5.3 affected, fixed in 7.5.4, lock has nested tar 6.2.1
+trivy;dependency;medium;CVE-2026-106444;package-lock.json:handlebars@4.7.9;CVE-2026-106444;;
+trivy;dependency;high;CVE-2026-112942;frontend/package-lock.json:vite@8.3.0;CVE-2026-112942;;
+trivy;dependency;medium;CVE-2019-25225;package-lock.json:sanitize-html@1.4.2;CVE-2019-25225;;
+trivy;dependency;high;NSWG-ECO-428;package-lock.json:base64url@0.0.6;;;
+trivy;dependency;medium;CVE-2026-101913;package-lock.json:ip-address@10.4.0;CVE-2026-101913;;
+trivy;dependency;medium;CVE-2026-82417;package-lock.json:qs@6.15.3;CVE-2026-82417;;
+trivy;dependency;high;CVE-2021-23337;package-lock.json:lodash@2.4.2;CVE-2021-23337;;
+trivy;dependency;high;CVE-2026-23950;package-lock.json:tar@6.2.1;CVE-2026-23950;;
+trivy;dependency;medium;GHSA-rvg8-pwq2-xj7q;package-lock.json:base64url@0.0.6;;;
+zap;dynamic;medium;10098;http://juice-shop:3000/rolldown-runtime-BoHGiXSq.js;;;
+zap;dynamic;low;90004-2;http://juice-shop:3000/sitemap.xml [Cross-Origin-Embedder-Policy];;;
+zap;dynamic;low;90004-2;http://juice-shop:3000/ [Cross-Origin-Embedder-Policy];;;
+zap;dynamic;medium;10038-1;http://juice-shop:3000/ftp/encrypt.pyc;;;
+zap;dynamic;low;90004-3;http://juice-shop:3000/sitemap.xml [Cross-Origin-Opener-Policy];;;
+zap;dynamic;medium;10098;http://juice-shop:3000/robots.txt;;;
+zap;dynamic;info;10109;http://juice-shop:3000;;;
+zap;dynamic;medium;10038-1;http://juice-shop:3000/ftp/coupons_2013.md.bak;;;
+zap;dynamic;info;10049-2;http://juice-shop:3000/rolldown-runtime-BoHGiXSq.js;;;
+zap;dynamic;info;10049-1;http://juice-shop:3000/ftp/coupons_2013.md.bak;;;
