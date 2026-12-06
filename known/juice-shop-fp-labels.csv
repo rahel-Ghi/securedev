@@ -29,16 +29,16 @@ semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-expres
 semgrep;code;medium;javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing;server.ts:300;;real;serveIndex enables directory listing of /encryptionkeys
 semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection;routes/login.ts:34;;real;email from request body interpolated into SQL, no sanitising (password part is hashed)
 semgrep;code;high;javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection;data/static/codefixes/dbSchemaChallenge_1.ts:5;;real;search text concatenated into SQL, only length-capped, no check blocks it
-trivy;dependency;high;CVE-2026-26960;package-lock.json:tar@6.2.1;CVE-2026-26960;;real;node-tar up to 7.5.3 affected, fixed in 7.5.4, lock has nested tar 6.2.1
-trivy;dependency;medium;CVE-2026-106444;package-lock.json:handlebars@4.7.9;CVE-2026-106444;;
-trivy;dependency;high;CVE-2026-112942;frontend/package-lock.json:vite@8.3.0;CVE-2026-112942;;
-trivy;dependency;medium;CVE-2019-25225;package-lock.json:sanitize-html@1.4.2;CVE-2019-25225;;
-trivy;dependency;high;NSWG-ECO-428;package-lock.json:base64url@0.0.6;;;
-trivy;dependency;medium;CVE-2026-101913;package-lock.json:ip-address@10.4.0;CVE-2026-101913;;
-trivy;dependency;medium;CVE-2026-82417;package-lock.json:qs@6.15.3;CVE-2026-82417;;
-trivy;dependency;high;CVE-2021-23337;package-lock.json:lodash@2.4.2;CVE-2021-23337;;
-trivy;dependency;high;CVE-2026-23950;package-lock.json:tar@6.2.1;CVE-2026-23950;;
-trivy;dependency;medium;GHSA-rvg8-pwq2-xj7q;package-lock.json:base64url@0.0.6;;;
+trivy;dependency;high;CVE-2026-26960;package-lock.json:tar@6.2.1;CVE-2026-26960;real;node-tar up to 7.5.3 affected, fixed in 7.5.4, lock has nested tar 6.2.1
+trivy;dependency;medium;CVE-2026-106444;package-lock.json:handlebars@4.7.9;CVE-2026-106444;real;handlebars 4.0.0 until 4.7.10 affected, lock has 4.7.9
+trivy;dependency;high;CVE-2026-112942;frontend/package-lock.json:vite@8.3.0;CVE-2026-112942;unsure;advisory text is about launch-editor, ranges on osv are unresolved so vite range not confirmed
+trivy;dependency;medium;CVE-2019-25225;package-lock.json:sanitize-html@1.4.2;CVE-2019-25225;real;sanitize-html below 2.0.0-beta affected, lock has 1.4.2
+trivy;dependency;high;NSWG-ECO-428;package-lock.json:base64url@0.0.6;;unsure;advisory not checked separately, same package and version as the GHSA row
+trivy;dependency;medium;CVE-2026-101913;package-lock.json:ip-address@10.4.0;CVE-2026-101913;real;ip-address below 10.5.1 affected, lock has 10.4.0
+trivy;dependency;medium;CVE-2026-82417;package-lock.json:qs@6.15.3;CVE-2026-82417;real;qs 2.2.5 up to below 6.16.0 affected, fixed 6.16.0, lock has 6.15.3
+trivy;dependency;high;CVE-2021-23337;package-lock.json:lodash@2.4.2;CVE-2021-23337;real;lodash below 4.17.21 affected, lock has nested 2.4.2
+trivy;dependency;high;CVE-2026-23950;package-lock.json:tar@6.2.1;CVE-2026-23950;real;node-tar up to 7.5.3 affected, fixed in 7.5.4, lock has nested tar 6.2.1
+trivy;dependency;medium;GHSA-rvg8-pwq2-xj7q;package-lock.json:base64url@0.0.6;;real;base64url before 3.0.0 affected, fixed in 3.0.0, lock has 0.0.6
 zap;dynamic;medium;10098;http://juice-shop:3000/rolldown-runtime-BoHGiXSq.js;;;
 zap;dynamic;low;90004-2;http://juice-shop:3000/sitemap.xml [Cross-Origin-Embedder-Policy];;;
 zap;dynamic;low;90004-2;http://juice-shop:3000/ [Cross-Origin-Embedder-Policy];;;
