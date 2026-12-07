@@ -26,18 +26,21 @@ def evaluate(findings: list[Finding], truth: dict) -> dict:
     for it in truth["items"]:
         classes = it.get("classes") or []
         wanted = _norm(it["file"])
+        skip = [_norm(x) for x in it.get("exclude") or []]
         tools = sorted(
             {
                 f.tool
                 for f in findings
-                if f.category in classes and wanted in _norm(f.location)
+                if f.category in classes
+                and wanted in _norm(f.location)
+                and not any(s in _norm(f.location) for s in skip)
             }
         )
         items.append(
             {
                 "id": it["id"],
                 "file": it["file"],
-                "line": it["line"],
+                "line": it.get("line"),
                 "source": it["source"],
                 "in_scope": bool(classes),
                 "classes": classes,
@@ -69,7 +72,7 @@ def format_truth(result: dict) -> str:
     for i in result["items"]:
         if not i["in_scope"]:
             continue
-        where = f"{i['file']}:{i['line']}"
+        where = i["file"] if i["line"] is None else f"{i['file']}:{i['line']}"
         found = ", ".join(i["detected_by"]) or "MISSED"
         lines.append(f"{i['id']:<22}{where:<66}{found}")
     lines.append("")
