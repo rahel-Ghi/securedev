@@ -1,0 +1,27 @@
+# Ground truth for DVWA (commit 502ac150ce37c20ca6e04cab7c5ca959f315f2d0).
+# Official items = the 19 module folders in DVWA's own vulnerabilities/ directory.
+# Written and committed BEFORE any detection results were compared.
+# Matching rule: a finding of the right class located inside the module folder counts as detected.
+# Files named impossible.php are DVWA's secure version, so findings there do not count.
+# classes = [code] means a static rule could plausibly find it (injection, dangerous sink,
+# weak primitive). An empty list = missing control or logic flaw, out of scope for these tools.
+items:
+  - {id: sqli,          file: vulnerabilities/sqli/,          source: official, classes: [code], exclude: [impossible.php]}
+  - {id: sqli-blind,    file: vulnerabilities/sqli_blind/,    source: official, classes: [code], exclude: [impossible.php]}
+  - {id: xss-dom,       file: vulnerabilities/xss_d/,         source: official, classes: [code], exclude: [impossible.php]}
+  - {id: xss-reflected, file: vulnerabilities/xss_r/,         source: official, classes: [code], exclude: [impossible.php]}
+  - {id: xss-stored,    file: vulnerabilities/xss_s/,         source: official, classes: [code], exclude: [impossible.php]}
+  - {id: command-exec,  file: vulnerabilities/exec/,          source: official, classes: [code], exclude: [impossible.php]}
+  - {id: file-inclusion, file: vulnerabilities/fi/,           source: official, classes: [code], exclude: [impossible.php]}
+  - {id: file-upload,   file: vulnerabilities/upload/,        source: official, classes: [code], exclude: [impossible.php]}
+  - {id: open-redirect, file: vulnerabilities/open_redirect/, source: official, classes: [code], exclude: [impossible.php]}
+  - {id: cryptography,  file: vulnerabilities/cryptography/,  source: official, classes: [code], exclude: [impossible.php]}
+  - {id: weak-id,       file: vulnerabilities/weak_id/,       source: official, classes: [code], exclude: [impossible.php]}
+  - {id: auth-bypass,   file: vulnerabilities/authbypass/,    source: official, classes: []}
+  - {id: broken-access, file: vulnerabilities/bac/,           source: official, classes: []}
+  - {id: brute-force,   file: vulnerabilities/brute/,         source: official, classes: []}
+  - {id: captcha,       file: vulnerabilities/captcha/,       source: official, classes: []}
+  - {id: csp-bypass,    file: vulnerabilities/csp/,           source: official, classes: [code], exclude: [impossible.php]}
+  - {id: csrf,          file: vulnerabilities/csrf/,          source: official, classes: []}
+  - {id: javascript,    file: vulnerabilities/javascript/,    source: official, classes: [code], exclude: [impossible.php]}
+  - {id: api,           file: vulnerabilities/api/,           source: official, classes: []}
