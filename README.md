@@ -1,4 +1,4 @@
-## SECUREDEV 
+# SECUREDEV
 
 ## What SECUREDEV is
 
@@ -15,7 +15,7 @@ results into one place.
 | Hadolint | Mistakes in Dockerfiles |
 | ZAP | Problems in a running web application |
 
-How it works : each scanner is a small plug-in. Its output is converted into the same
+How it works: each scanner is a small plug-in. Its output is converted into the same
 finding format. The core then removes duplicates, ranks the findings by risk, and gives a simple pass/fail result (the "gate") that a CI pipeline can use.
 
 ## The parts of the project
@@ -27,6 +27,7 @@ finding format. The core then removes duplicates, ranks the findings by risk, an
 | Core | `report.py`, `summary.py`, `cli.py` | Writes the JSON, CSV and HTML reports, prints the per-tool table, and provides the command line |
 | Core | `groundtruth.py`, `sample.py` | Support for the experiments: comparing with known vulnerabilities (E2) and checking false positives |
 | Plug-ins | `plugins/*.py` | One small file per scanner |
+| Config | `config.yaml`, `config-juiceshop.yaml`, `config-dvwa.yaml`, `config-cv.yaml`, `config-self.yaml` | Which scanners run, and with which options, for each target |
 | Tests | `tests/` | Automatic tests, using real sample output from each tool |
 | Experiments | `known/` | The answer keys (written before I compared anything) and my false-positive labels |
 | Design | `docs/ADR-001..003` | Short notes on why I designed it this way |
@@ -51,51 +52,56 @@ fixed version, so you don't have to install the scanners yourself.
 
         python -m core.cli <folder to scan> --config config.yaml --out results\scan.json
 
+   For example, the CV project: `python -m core.cli samples\cv-project --config config-cv.yaml --out results\cv.json`
+
    This prints the number of findings (after and before removing duplicates), the time each scanner took, a summary table, and the gate result. It also writes JSON, CSV and HTML reports next to the `--out` name. Add `--truth <answer key>` to compare the findings with known vulnerabilities.
 
 ## Experiments
 
 I measured the platform on three targets: Juice Shop and DVWA (two practice apps that contain
-vulnerabilities on purpose) and this project itself.
+vulnerabilities on purpose) and my own project in what i have done (in big data) a small Python script that clusters resumes with,Spark. As an extra check, SECUREDEV also scanned its own code.
 
 | ID | What I did | Main result | Where to find it |
 |---|---|---|---|
-| E1 | Ran all scanners and counted findings per tool | Juice Shop: about 265 findings. DVWA:49. This project: 1 | `docs/results/` |
+| E1 | Ran all scanners and counted findings per tool | Juice Shop: 264 findings. DVWA: 49. Own project (CV script): 0. SECUREDEV's own code: 1 | `docs/results/` |
 | E2 | Compared the findings with the known vulnerabilities, and checked 10 findings per tool by hand for false positives | Known weak spots found: Juice Shop 5 of 9, DVWA 5 of 13. Precision on the hand-checked findings: Gitleaks 0.50, Semgrep 0.89, Hadolint, Trivy and ZAP 1.0 | `known/`, `docs/results/*.truth.json` |
-| E3 | Counted findings before and after removing duplicates | Juice Shop 265 to 264, DVWA 49 to 49 | Printed on every scan |
+| E3 | Counted findings before and after removing duplicates | Juice Shop 265 to 264, DVWA 49 to 49, own project 0 to 0 | Printed on every scan |
 | E4 | Timed each scanner and the whole pipeline (3 runs) | The full pipeline takes about 290 seconds on Juice Shop (median). Semgrep is the slowest (about 120 s) and Hadolint the fastest (about 1.4 s) | `docs/results-e4.md` |
 
-What I scanned: Juice Shop v20.5.0, DVWA commit `502ac150ce37c20ca6e04cab7c5ca959f315f2d0`,
-and this project at commit `2c0b91642b6dd7490927b4e4071afaa37c7363ad`.
+What I scanned:
+
+- Juice Shop v20.5.0
+- DVWA commit `502ac150ce37c20ca6e04cab7c5ca959f315f2d0`
+- My own project (the Spark resume-clustering script), commit `dcb0572a1affaf53321a1dc485786092fe4da8b3`
+- SECUREDEV itself (extra self-scan), commit `2c0b91642b6dd7490927b4e4071afaa37c7363ad`
 
 ### Limits of the results
 
 **Scanners**
 
-- **ZAP** ran only in baseline mode: it does not log in and only reads server responses. I ran it on Juice Shop only. DVWA keeps its vulnerable pages behind a login and needs a database set up first, so an unauthenticated scan would only see the login page. This project is not a web application,so there was nothing for ZAP to scan. ZAP also gave slightly different counts across runs(33 to 35 findings on Juice Shop), and most of its findings are missing headers or caching notes.
+- **ZAP** ran only in baseline mode: it does not log in and only reads server responses. I ran it on Juice Shop only. DVWA keeps its vulnerable pages behind a login and needs a database set up first, so an unauthenticated scan would only see the login page. My own project is not a web application, so there was nothing for ZAP to scan. ZAP also gave slightly different counts across runs (33 to 35 findings on Juice Shop), and most of its findings are missing headers or caching notes.
 - **Semgrep** used the free rule sets and follows data inside one file only. It found 5 of the 13 in-scope DVWA modules and 3 of 7 in-scope Juice Shop code items. It also flagged DVWA's secure `impossible.php`, because it does not understand the input checks there.
 - **Gitleaks** finds things that look like secrets. About half of what I checked on Juice Shop
   were fake or unusable values in test files.
-- **Trivy** only reads dependency files and reports vulnerable versions, not whether they can be exploited. DVWA has one small dependency file (0 findings), and this project has none.
-- **Hadolint** is reliable for what it checks, but most findings are low-severity style warnings, and it needs a Dockerfile (this project has none).
+- **Trivy** only reads dependency files and reports vulnerable versions, not whether they can be exploited. DVWA has one small dependency file (0 findings), and my own project has none.
+- **Hadolint** is reliable for what it checks, but most findings are low-severity style warnings, and it needs a Dockerfile (my own project has none).
 
 **Method**
 
 - For the false-positive check I labelled 10 findings per tool by hand, all from the Juice Shop scan. I was the only reviewer and a few cases were judgement calls (marked `unsure`). The 95% ranges
   are wide.
-- The answer keys are not complete,and the matching is lenient: a finding in the same file (or the same module folder in DVWA) counts as a detection.For example, Semgrep also found real
+- The answer keys are not complete, and the matching is lenient: a finding in the same file (or the same module folder in DVWA) counts as a detection. For example, Semgrep also found real
   SQL-injection-style code in DVWA modules that are not in my key.
-- The duplicate removal uses the rule name as part of the key,so one line reported under two
+- The duplicate removal uses the rule name as part of the key, so one line reported under two
   rule names is kept twice.
 - Scanner images are pinned, but some rule sets and the Trivy database come from the internet,
   so results may change over time.
 - The timing is from three runs on one laptop, and Semgrep got faster with each run (probably
   caching). The scanners run one after another.
+- My own project is a small script with no dependency files, no Dockerfile and no web page. All scanners reported nothing, so it only shows that the platform passes a clean project.
 
 ## Platform versus helper commands
 
 All numbers in the experiments come from the platform itself (`python -m core.cli` and
 `python -m core.sample`). I also used a few direct commands, like `curl` for checking headers
 or running Trivy by hand, but only to check findings manually, never to produce results.
-
-
