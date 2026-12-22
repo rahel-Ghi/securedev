@@ -1,0 +1,250 @@
+{
+  "in_scope": 9,
+  "out_of_scope": 13,
+  "detected_any": 5,
+  "items": [
+    {
+      "id": "sqli-login",
+      "file": "routes/login.ts",
+      "line": 34,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "sqli-search",
+      "file": "routes/search.ts",
+      "line": 23,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "nosql-review-filter",
+      "file": "routes/updateProductReviews.ts",
+      "line": 18,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "nosql-review-multi",
+      "file": "routes/updateProductReviews.ts",
+      "line": 20,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "xss-search-desc",
+      "file": "frontend/src/app/search-result/search-result.component.ts",
+      "line": 113,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "xss-search-value",
+      "file": "frontend/src/app/search-result/search-result.component.ts",
+      "line": 146,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "redirect-includes",
+      "file": "lib/insecurity.ts",
+      "line": 136,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "secret-rsa-key",
+      "file": "lib/insecurity.ts",
+      "line": 21,
+      "source": "manual",
+      "in_scope": true,
+      "classes": [
+        "secret"
+      ],
+      "detected_by": [
+        "gitleaks"
+      ]
+    },
+    {
+      "id": "secret-hmac",
+      "file": "lib/insecurity.ts",
+      "line": 42,
+      "source": "manual",
+      "in_scope": true,
+      "classes": [
+        "secret"
+      ],
+      "detected_by": [
+        "gitleaks"
+      ]
+    },
+    {
+      "id": "logic-chat-discount",
+      "file": "routes/chat.ts",
+      "line": 180,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "logic-chat-coupon",
+      "file": "routes/chat.ts",
+      "line": 185,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "logic-passkey-key",
+      "file": "routes/passkey.ts",
+      "line": 142,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "logic-passkey-login",
+      "file": "routes/passkey.ts",
+      "line": 222,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "logic-review-user",
+      "file": "routes/updateProductReviews.ts",
+      "line": 16,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "data-redirect-1",
+      "file": "lib/insecurity.ts",
+      "line": 124,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "data-redirect-2",
+      "file": "lib/insecurity.ts",
+      "line": 125,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "data-redirect-3",
+      "file": "lib/insecurity.ts",
+      "line": 126,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "route-administration",
+      "file": "frontend/src/app/app.routing.ts",
+      "line": 80,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "route-score-board",
+      "file": "frontend/src/app/app.routing.ts",
+      "line": 187,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "route-web3-sandbox",
+      "file": "frontend/src/app/app.routing.ts",
+      "line": 245,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "route-token-matcher",
+      "file": "frontend/src/app/app.routing.ts",
+      "line": 267,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "route-obfuscated",
+      "file": "frontend/src/app/app.routing.ts",
+      "line": 306,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    }
+  ],
+  "per_tool": {
+    "gitleaks": {
+      "eligible": 2,
+      "detected": 2,
+      "missed": []
+    },
+    "semgrep": {
+      "eligible": 7,
+      "detected": 3,
+      "missed": [
+        "nosql-review-filter",
+        "nosql-review-multi",
+        "xss-search-desc",
+        "xss-search-value"
+      ]
+    }
+  }
+}

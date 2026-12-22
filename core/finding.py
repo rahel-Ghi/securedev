@@ -13,7 +13,7 @@ class Severity(str, Enum):
 class Finding(BaseModel):
     tool: str
     rule: str
-    category: str          # secret, dependency, code, dockerfile, image, dynamic
+    category: str          # secret, dependency, code, dockerfile, dynamic
     severity: Severity
     location: str          # file:line, package, or URL
     cve: str | None = None

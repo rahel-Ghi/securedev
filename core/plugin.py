@@ -17,3 +17,7 @@ class Scanner(ABC):
     @abstractmethod
     def parse(self, raw: str) -> list[Finding]:
         """Convert raw tool output into common findings."""
+
+
+class ScannerError(Exception):
+    """Raised when a scanner fails or times out."""

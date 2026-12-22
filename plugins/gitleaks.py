@@ -5,13 +5,9 @@ import tempfile
 from pathlib import Path
 
 from core.finding import Finding, Severity
-from core.plugin import Scanner
+from core.plugin import Scanner, ScannerError
 
 IMAGE = "zricethezav/gitleaks:v8.30.1"
-
-
-class ScannerError(Exception):
-    """Raised when a scanner fails or times out."""
 
 
 class GitleaksScanner(Scanner):
@@ -32,9 +28,12 @@ class GitleaksScanner(Scanner):
             if (Path(target) / ".gitleaks.toml").exists():
                 cmd += ["--config", "/repo/.gitleaks.toml"]
 
+            if not (Path(target) / ".git").exists():
+                cmd.append("--no-git")  # plain folder: scan the files, not git history
             try:
                 result = subprocess.run(
-                    cmd, capture_output=True, text=True, timeout=timeout
+                    cmd, capture_output=True, text=True, 
+                    encoding="utf-8", errors="replace",timeout=timeout,
                 )
             except subprocess.TimeoutExpired:
                 raise ScannerError(f"gitleaks timed out after {timeout}s")

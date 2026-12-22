@@ -1,0 +1,179 @@
+{
+  "findings": [
+    {
+      "tool": "hadolint",
+      "rule": "DL3006",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "Dockerfile:23",
+      "cve": null,
+      "fingerprint": "da76d3166963b3eb",
+      "risk": 3.2
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3006",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "test/smoke/Dockerfile:1",
+      "cve": null,
+      "fingerprint": "ae2114dd6f95093e",
+      "risk": 3.2
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3018",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "test/smoke/Dockerfile:3",
+      "cve": null,
+      "fingerprint": "f4371fffea3d361f",
+      "risk": 3.2
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3045",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "test/smoke/Dockerfile:5",
+      "cve": null,
+      "fingerprint": "015578ae0f70ae19",
+      "risk": 3.2
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:6",
+      "cve": null,
+      "fingerprint": "108f1890a3156e82",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:7",
+      "cve": null,
+      "fingerprint": "518d6ecf836072f1",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:8",
+      "cve": null,
+      "fingerprint": "117d00df6c3b2c37",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:9",
+      "cve": null,
+      "fingerprint": "050a92d9b933d101",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:10",
+      "cve": null,
+      "fingerprint": "9f17e9ee30d4d6d7",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:11",
+      "cve": null,
+      "fingerprint": "d402ba8128e63e70",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:12",
+      "cve": null,
+      "fingerprint": "a413132fd2948ca0",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:13",
+      "cve": null,
+      "fingerprint": "83afc389bfa7669a",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:14",
+      "cve": null,
+      "fingerprint": "0f10687fc00b04de",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:21",
+      "cve": null,
+      "fingerprint": "c4ae1d6693b88f15",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3066",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "infrastructure/Dockerfile:21",
+      "cve": null,
+      "fingerprint": "893c24ae3680ce41",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3019",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "test/smoke/Dockerfile:3",
+      "cve": null,
+      "fingerprint": "1d19d2c8d667b8fc",
+      "risk": 0.8
+    }
+  ],
+  "failures": [],
+  "gate": {
+    "passed": true,
+    "reasons": []
+  },
+  "duplicates_removed": 0,
+  "stats": [
+    {
+      "scanner": "hadolint",
+      "findings": 16,
+      "seconds": 1.34,
+      "ok": true
+    }
+  ],
+  "total_seconds": 1.35
+}

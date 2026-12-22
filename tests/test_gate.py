@@ -43,3 +43,12 @@ def test_secret_fails_even_if_severity_is_low():
 def test_secret_rule_can_be_turned_off():
     findings = [make(Severity.LOW, category="secret")]
     assert evaluate(findings, LIMITS, fail_on_secret=False).passed is True
+
+
+def test_zero_limit_means_not_checked():
+    findings = [make(Severity.HIGH)] * 10
+    assert evaluate(findings, {"high": 0}).passed is True
+    assert evaluate([], {"high": 0}).passed is True
+
+
+  

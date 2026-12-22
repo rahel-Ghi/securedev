@@ -76,7 +76,7 @@ track them.
     risk = severity weight x category weight
 
 - Severity weights: critical 10, high 7, medium 4, low 1, info 0.
-- Category weights: secret 1.7, dependency 1.4, dynamic 1.3, image 1.3,
+- Category weights: secret 1.7, dependency 1.4, dynamic 1.3,
   code 1.2, dockerfile 0.8. A category that is not in the table gets 1.0.
 
 The category order follows how directly a finding can be abused. A leaked

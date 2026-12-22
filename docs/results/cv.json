@@ -1,0 +1,36 @@
+{
+  "findings": [],
+  "failures": [],
+  "gate": {
+    "passed": true,
+    "reasons": []
+  },
+  "duplicates_removed": 0,
+  "stats": [
+    {
+      "scanner": "gitleaks",
+      "findings": 0,
+      "seconds": 1.38,
+      "ok": true
+    },
+    {
+      "scanner": "trivy",
+      "findings": 0,
+      "seconds": 29.69,
+      "ok": true
+    },
+    {
+      "scanner": "semgrep",
+      "findings": 0,
+      "seconds": 10.36,
+      "ok": true
+    },
+    {
+      "scanner": "hadolint",
+      "findings": 0,
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "total_seconds": 41.47
+}

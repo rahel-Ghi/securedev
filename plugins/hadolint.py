@@ -5,7 +5,7 @@ from pathlib import Path
 
 from core.finding import Finding, Severity
 from core.plugin import Scanner
-from plugins.gitleaks import ScannerError
+from core.plugin import ScannerError
 
 IMAGE = "hadolint/hadolint:v2.15.1"
 
@@ -21,12 +21,20 @@ class HadolintScanner(Scanner):
     name = "hadolint"
 
     def run(self, target: str, timeout: int = 120) -> str:
-        if not (Path(target) / "Dockerfile").exists():
+        root = Path(target)
+        skip = {".git", ".venv", "node_modules", "samples"}
+        dockerfiles = sorted(
+            p.relative_to(root).as_posix()
+            for p in root.rglob("Dockerfile")
+            if not skip & set(p.relative_to(root).parts)
+        )
+        if not dockerfiles:
             return "[]"  # nothing to check
         cmd = [
             "docker", "run", "--rm",
-            "-v", f"{Path(target).resolve()}:/work",
-            IMAGE, "hadolint", "--format", "json", "/work/Dockerfile",
+            "-v", f"{root.resolve()}:/work",
+            IMAGE, "hadolint", "--format", "json",
+            *[f"/work/{d}" for d in dockerfiles],
         ]
         try:
             result = subprocess.run(

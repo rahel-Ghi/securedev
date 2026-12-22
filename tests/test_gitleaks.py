@@ -56,3 +56,15 @@ def test_run_timeout_raises(monkeypatch, tmp_path):
     monkeypatch.setattr(subprocess, "run", fake)
     with pytest.raises(ScannerError):
         GitleaksScanner().run(str(tmp_path))
+
+
+def test_plain_folder_is_scanned_without_git(monkeypatch, tmp_path):
+    captured = {}
+
+    def fake(cmd, **kwargs):
+        captured["cmd"] = cmd
+        return subprocess.CompletedProcess(cmd, 0, "", "")
+
+    monkeypatch.setattr(subprocess, "run", fake)
+    GitleaksScanner().run(str(tmp_path))
+    assert "--no-git" in captured["cmd"]  

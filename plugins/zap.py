@@ -7,7 +7,7 @@ from pathlib import Path
 
 from core.finding import Finding, Severity
 from core.plugin import Scanner
-from plugins.gitleaks import ScannerError
+from core.plugin import ScannerError
 
 IMAGE = "ghcr.io/zaproxy/zaproxy:2.17.1"
 
@@ -42,7 +42,8 @@ class ZapScanner(Scanner):
             ]
             try:
                 result = subprocess.run(
-                    cmd, capture_output=True, text=True, timeout=timeout
+                    cmd, capture_output=True, text=True,
+                    encoding="utf-8", errors="replace", timeout=timeout,
                 )
             except subprocess.TimeoutExpired:
                 raise ScannerError(f"zap timed out after {timeout}s")
