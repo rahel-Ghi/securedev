@@ -64,7 +64,7 @@ vulnerabilities on purpose) and my own project in what i have done (in big data)
 | ID | What I did | Main result | Where to find it |
 |---|---|---|---|
 | E1 | Ran all scanners and counted findings per tool | Juice Shop: 264 findings. DVWA: 49. Own project (CV script): 0. SECUREDEV's own code: 1 | `docs/results/` |
-| E2 | Compared the findings with the known vulnerabilities, and checked 10 findings per tool by hand for false positives | Known weak spots found: Juice Shop 5 of 9, DVWA 5 of 13. Precision on the hand-checked findings: Gitleaks 0.50, Semgrep 0.89, Hadolint, Trivy and ZAP 1.0 | `known/`, `docs/results/*.truth.json` |
+| E2 | Compared the findings with the known vulnerabilities, and checked 10 findings per tool by hand for false positives |Known weak spots found: Juice Shop 5 of 9 (same file; 3 of 9 at the exact line), DVWA 5 of 13. Precision on the hand-checked findings: Gitleaks 0.50, Semgrep 0.89, Hadolint, Trivy and ZAP 1.0 | `known/`, `docs/results/*.truth.json` |
 | E3 | Counted findings before and after removing duplicates | Juice Shop 265 to 264, DVWA 49 to 49, own project 0 to 0 | Printed on every scan |
 | E4 | Timed each scanner and the whole pipeline (3 runs) | The full pipeline takes about 290 seconds on Juice Shop (median). Semgrep is the slowest (about 120 s) and Hadolint the fastest (about 1.4 s) | `docs/results-e4.md` |
 
@@ -98,7 +98,7 @@ What I scanned:
   so results may change over time.
 - The timing is from three runs on one laptop, and Semgrep got faster with each run (probably
   caching). The scanners run one after another.
-- My own project is a small script with no dependency files, no Dockerfile and no web page. All scanners reported nothing, so it only shows that the platform passes a clean project.
+- My own project is a small script with no dependency files, no Dockerfile and no web page. All scanners reported nothing, so it only shows that the platform passes a clean project. (The first gitleaks run did not actually scan this folder because it is not a git repository; after the fix, a gitleaks-only re-run also found 0 secrets: `docs/results/cv-gitleaks.json`.)
 
 ## Platform versus helper commands
 

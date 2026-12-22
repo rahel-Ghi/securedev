@@ -1,0 +1,2677 @@
+{
+  "findings": [
+    {
+      "tool": "trivy",
+      "rule": "CVE-2023-46233",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:crypto-js@3.3.0",
+      "cve": "CVE-2023-46233",
+      "fingerprint": "3871fb0dda94517e",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-71851",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:crypto-js@3.3.0",
+      "cve": "CVE-2026-71851",
+      "fingerprint": "0d4cbfeddc6e0e78",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-106445",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:handlebars@4.7.9",
+      "cve": "CVE-2026-106445",
+      "fingerprint": "6f294ee6a49a9144",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-106446",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:handlebars@4.7.9",
+      "cve": "CVE-2026-106446",
+      "fingerprint": "813d17752144c1b8",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2015-9235",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:jsonwebtoken@0.1.0",
+      "cve": "CVE-2015-9235",
+      "fingerprint": "08c679fa651f077b",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2015-9235",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:jsonwebtoken@0.4.0",
+      "cve": "CVE-2015-9235",
+      "fingerprint": "b4772d2375749978",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2019-10744",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:lodash@2.4.2",
+      "cve": "CVE-2019-10744",
+      "fingerprint": "7be37ab6266f18ad",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "GHSA-5mrr-rgp6-x4gr",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:marsdb@0.6.11",
+      "cve": null,
+      "fingerprint": "01715dca8df7d0c9",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-90711",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:proxy-addr@2.0.7",
+      "cve": "CVE-2026-90711",
+      "fingerprint": "0ae6b7935558cb4d",
+      "risk": 14.0
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-59873",
+      "category": "dependency",
+      "severity": "critical",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-59873",
+      "fingerprint": "3f5e760f9c081cfd",
+      "risk": 14.0
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "data/static/users.yml:88",
+      "cve": null,
+      "fingerprint": "715c77fa96f7c209",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "data/static/users.yml:151",
+      "cve": null,
+      "fingerprint": "1f97a5348a32f624",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "data/static/users.yml:296",
+      "cve": null,
+      "fingerprint": "268138eca1b15678",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/app.guard.spec.ts:46",
+      "cve": null,
+      "fingerprint": "cdcedec8ad891271",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/faucet/faucet.component.ts:34",
+      "cve": null,
+      "fingerprint": "ae57612e5b727cd2",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/last-login-ip/last-login-ip.component.spec.ts:78",
+      "cve": null,
+      "fingerprint": "681c9e98015cb9d1",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/last-login-ip/last-login-ip.component.spec.ts:72",
+      "cve": null,
+      "fingerprint": "ba054d9599f08357",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/manage-passkeys/passkey-providers.ts:9",
+      "cve": null,
+      "fingerprint": "da39290c4cc0aafc",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/manage-passkeys/passkey-providers.ts:11",
+      "cve": null,
+      "fingerprint": "8625b318f1cdde1f",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/manage-passkeys/passkey-providers.ts:20",
+      "cve": null,
+      "fingerprint": "2b5ef31e54833322",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/oauth/oauth.component.spec.ts:91",
+      "cve": null,
+      "fingerprint": "09f13e6ca4dcba91",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "frontend/src/app/oauth/oauth.component.spec.ts:98",
+      "cve": null,
+      "fingerprint": "400d926296742d52",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "private-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "lib/insecurity.ts:21",
+      "cve": null,
+      "fingerprint": "034c10d844fcf086",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "private-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "infrastructure/terraform/networking.tf:171",
+      "cve": null,
+      "fingerprint": "5cb7ddce7201ef72",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "routes/login.ts:64",
+      "cve": null,
+      "fingerprint": "f36fabbe8f2749ed",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "private-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "terraform/networking.tf:171",
+      "cve": null,
+      "fingerprint": "ef3266f741624973",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:42",
+      "cve": null,
+      "fingerprint": "8f7cdf09fb02a517",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:66",
+      "cve": null,
+      "fingerprint": "b403e9d68f22da1b",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:85",
+      "cve": null,
+      "fingerprint": "b671ebc8416333e1",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:104",
+      "cve": null,
+      "fingerprint": "a670e1a751e578dd",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:123",
+      "cve": null,
+      "fingerprint": "8916249e6e2e0d47",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:142",
+      "cve": null,
+      "fingerprint": "e93e6caa6f1674e3",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:182",
+      "cve": null,
+      "fingerprint": "5700f73a3765a410",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:214",
+      "cve": null,
+      "fingerprint": "fea448910d2b1b8c",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:240",
+      "cve": null,
+      "fingerprint": "9e041b238f954281",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:257",
+      "cve": null,
+      "fingerprint": "b40f9285322c96a3",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:266",
+      "cve": null,
+      "fingerprint": "ae89987ecded47a2",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:292",
+      "cve": null,
+      "fingerprint": "7ca4547fcb3ed645",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:317",
+      "cve": null,
+      "fingerprint": "c0d061b4fd4cfe27",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:352",
+      "cve": null,
+      "fingerprint": "33710ba2af531a23",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:379",
+      "cve": null,
+      "fingerprint": "1f68938cc2c4c3b9",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/2fa.test.ts:412",
+      "cve": null,
+      "fingerprint": "04ba2e43e0018f57",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/checkKeys.test.ts:46",
+      "cve": null,
+      "fingerprint": "26037792ac1ca13d",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/checkKeys.test.ts:57",
+      "cve": null,
+      "fingerprint": "aec77a678a747054",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/checkKeys.test.ts:68",
+      "cve": null,
+      "fingerprint": "405717df90cbb3e4",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/erasure-request.test.ts:36",
+      "cve": null,
+      "fingerprint": "8f9b2f2e20285dba",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/erasure-request.test.ts:55",
+      "cve": null,
+      "fingerprint": "cb88df747f265d9c",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/erasure-request.test.ts:68",
+      "cve": null,
+      "fingerprint": "92f91fbce8053537",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/erasure-request.test.ts:82",
+      "cve": null,
+      "fingerprint": "02c332590c9705da",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/erasure-request.test.ts:94",
+      "cve": null,
+      "fingerprint": "e7b6c1cf7d8cc25d",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/erasure-request.test.ts:106",
+      "cve": null,
+      "fingerprint": "eb50a93f98c30101",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/chat.test.ts:277",
+      "cve": null,
+      "fingerprint": "1c15ec99355122f4",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/basket.test.ts:115",
+      "cve": null,
+      "fingerprint": "6b8e719963215d62",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/basket.test.ts:241",
+      "cve": null,
+      "fingerprint": "ed1759a3d4e96416",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/product-review.test.ts:170",
+      "cve": null,
+      "fingerprint": "55d7c27c5d2911ad",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/product-review.test.ts:184",
+      "cve": null,
+      "fingerprint": "87c8e2679cfb1e46",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/helpers/passkey.ts:56",
+      "cve": null,
+      "fingerprint": "f91d8b1dbb92a7d7",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/passkey.test.ts:21",
+      "cve": null,
+      "fingerprint": "32768ebaca3a1a7c",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/feedback.test.ts:117",
+      "cve": null,
+      "fingerprint": "95ea0d2093ff3b2e",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/feedback.test.ts:143",
+      "cve": null,
+      "fingerprint": "22481b3433712bf3",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/login.test.ts:147",
+      "cve": null,
+      "fingerprint": "ddc6d1741c8be31d",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/login.test.ts:245",
+      "cve": null,
+      "fingerprint": "5a4e4cff7fd3122f",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/login.test.ts:267",
+      "cve": null,
+      "fingerprint": "f1ec318b3d8b5239",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/user.test.ts:240",
+      "cve": null,
+      "fingerprint": "08ad8c1c70105668",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/user.test.ts:289",
+      "cve": null,
+      "fingerprint": "66839638432429e2",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/user.test.ts:304",
+      "cve": null,
+      "fingerprint": "fd8a35543d1d0a9a",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/user.test.ts:318",
+      "cve": null,
+      "fingerprint": "d7195cd80df8e873",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/user.test.ts:280",
+      "cve": null,
+      "fingerprint": "a2511683952ad40f",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/user.test.ts:280",
+      "cve": null,
+      "fingerprint": "0e33ef36ed786ed2",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/data-export.test.ts:53",
+      "cve": null,
+      "fingerprint": "4c9312c8605727a8",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/data-export.test.ts:73",
+      "cve": null,
+      "fingerprint": "40097696335383c2",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/data-export.test.ts:90",
+      "cve": null,
+      "fingerprint": "d30643a1ce14566a",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/api/data-export.test.ts:110",
+      "cve": null,
+      "fingerprint": "d5abff43ee3a92da",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/cypress/e2e/forgedJwt.spec.ts:7",
+      "cve": null,
+      "fingerprint": "5d20852e0568b349",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/cypress/e2e/forgedJwt.spec.ts:22",
+      "cve": null,
+      "fingerprint": "32a035a198848645",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/cypress/e2e/forgedJwt.spec.ts:38",
+      "cve": null,
+      "fingerprint": "fb27d7150e353489",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/cypress/e2e/totpSetup.spec.ts:7",
+      "cve": null,
+      "fingerprint": "f12630e5c8c4ef08",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/cypress/e2e/login.spec.ts:126",
+      "cve": null,
+      "fingerprint": "cced65fde8a234ae",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/server/currentUser.unit.test.ts:40",
+      "cve": null,
+      "fingerprint": "6a4e5e3af436c8d0",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/server/currentUser.unit.test.ts:43",
+      "cve": null,
+      "fingerprint": "ddb112fd16916014",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/server/verify.unit.test.ts:283",
+      "cve": null,
+      "fingerprint": "4605ef506f0bba38",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/server/verify.unit.test.ts:291",
+      "cve": null,
+      "fingerprint": "3fabc757be0704c8",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/server/verify.unit.test.ts:308",
+      "cve": null,
+      "fingerprint": "b97c226882c15451",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "jwt",
+      "category": "secret",
+      "severity": "high",
+      "location": "test/server/verify.unit.test.ts:316",
+      "cve": null,
+      "fingerprint": "242c843e5c17141a",
+      "risk": 11.9
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-112942",
+      "category": "dependency",
+      "severity": "high",
+      "location": "frontend/package-lock.json:vite@8.3.0",
+      "cve": "CVE-2026-112942",
+      "fingerprint": "d1372415ea4375f3",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140009",
+      "category": "dependency",
+      "severity": "high",
+      "location": "frontend/package-lock.json:ws@8.18.0",
+      "cve": "CVE-2026-140009",
+      "fingerprint": "dd8d4bfe17de6a77",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-48779",
+      "category": "dependency",
+      "severity": "high",
+      "location": "frontend/package-lock.json:ws@8.18.0",
+      "cve": "CVE-2026-48779",
+      "fingerprint": "6d44dcb0e455b615",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140009",
+      "category": "dependency",
+      "severity": "high",
+      "location": "frontend/package-lock.json:ws@8.21.3",
+      "cve": "CVE-2026-140009",
+      "fingerprint": "de83b00b93db6038",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-19481",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:@fastify/busboy@2.1.1",
+      "cve": "CVE-2026-19481",
+      "fingerprint": "a15efccf95095b2c",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "NSWG-ECO-428",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:base64url@0.0.6",
+      "cve": null,
+      "fingerprint": "8077b38fcc2002cb",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-102990",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:basic-ftp@5.3.1",
+      "cve": "CVE-2026-102990",
+      "fingerprint": "b410e0b770be6bbf",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-111181",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:body-parser@1.20.6",
+      "cve": "CVE-2026-111181",
+      "fingerprint": "fa38e1b20c34e007",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-102276",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:brace-expansion@1.1.18",
+      "cve": "CVE-2026-102276",
+      "fingerprint": "814c1b6700ffa20a",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-102278",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:brace-expansion@1.1.18",
+      "cve": "CVE-2026-102278",
+      "fingerprint": "8c1e94d4d1d0e26c",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-87776",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:compression@1.8.1",
+      "cve": "CVE-2026-87776",
+      "fingerprint": "2c521660d8099c6f",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-137200",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:engine.io@6.6.11",
+      "cve": "CVE-2026-137200",
+      "fingerprint": "8e42c1581809344c",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2020-15084",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:express-jwt@0.1.3",
+      "cve": "CVE-2020-15084",
+      "fingerprint": "2df8e7330a6fa9bf",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-84375",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:js-yaml@3.15.0",
+      "cve": "CVE-2026-84375",
+      "fingerprint": "3ddad199de05e500",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "GHSA-5p4m-2wfm-xmqj",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:js-yaml@3.15.0",
+      "cve": null,
+      "fingerprint": "ff663668407c6941",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-23539",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:jsonwebtoken@0.1.0",
+      "cve": "CVE-2022-23539",
+      "fingerprint": "18964a17d8613dc3",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "NSWG-ECO-17",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:jsonwebtoken@0.1.0",
+      "cve": null,
+      "fingerprint": "ff8a2082957bcdf5",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-23539",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:jsonwebtoken@0.4.0",
+      "cve": "CVE-2022-23539",
+      "fingerprint": "3585dc1e128c940b",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "NSWG-ECO-17",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:jsonwebtoken@0.4.0",
+      "cve": null,
+      "fingerprint": "910fde5b1231d767",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2016-1000223",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:jws@0.2.6",
+      "cve": "CVE-2016-1000223",
+      "fingerprint": "fcb56390469b478e",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2025-65945",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:jws@0.2.6",
+      "cve": "CVE-2025-65945",
+      "fingerprint": "3142b231a645c529",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2018-16487",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:lodash@2.4.2",
+      "cve": "CVE-2018-16487",
+      "fingerprint": "75a8bc5a211d5f8c",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2021-23337",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:lodash@2.4.2",
+      "cve": "CVE-2021-23337",
+      "fingerprint": "c23a07b721e5f056",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2017-18214",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:moment@2.0.0",
+      "cve": "CVE-2017-18214",
+      "fingerprint": "7ae6dd3f14205336",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-24785",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:moment@2.0.0",
+      "cve": "CVE-2022-24785",
+      "fingerprint": "329ab220e777daa7",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-113872",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:multer@2.4.0",
+      "cve": "CVE-2026-113872",
+      "fingerprint": "cdc4c9a5e3fcf587",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-25887",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2022-25887",
+      "fingerprint": "afde2ed600a3880f",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140230",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140230",
+      "fingerprint": "0c060b4c46fa2125",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140231",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140231",
+      "fingerprint": "a0c715f5b9abdda1",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140234",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140234",
+      "fingerprint": "eabed24f74793789",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140236",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140236",
+      "fingerprint": "f0fb95b199067abb",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140238",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140238",
+      "fingerprint": "fa1c43405651ee97",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140239",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140239",
+      "fingerprint": "b12c4955c14213ab",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140240",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140240",
+      "fingerprint": "d5c72dffb9252d10",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140244",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140244",
+      "fingerprint": "a25bf36f22ac62ee",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140246",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140246",
+      "fingerprint": "63260df3d2494c71",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140247",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-140247",
+      "fingerprint": "c9f86af828a2cb45",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-23745",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-23745",
+      "fingerprint": "75715f26168e7d16",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-23950",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-23950",
+      "fingerprint": "e03d8ef265fcd53b",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-24842",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-24842",
+      "fingerprint": "ca4dc80f70801054",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-26960",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-26960",
+      "fingerprint": "7d17f32fa9106c3a",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-29786",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-29786",
+      "fingerprint": "e1af1ac557276db1",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-31802",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-31802",
+      "fingerprint": "3393e26e5cc47cd6",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-59874",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-59874",
+      "fingerprint": "bba780bb881f2f97",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-73566",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-73566",
+      "fingerprint": "066acabe6c378b42",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-109383",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-109383",
+      "fingerprint": "923145bc620747ee",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-12151",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-12151",
+      "fingerprint": "93929535a3084774",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-1526",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-1526",
+      "fingerprint": "853f4714c2d5d8cf",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-2229",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-2229",
+      "fingerprint": "e8447ec9c5a58c90",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-87018",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-87018",
+      "fingerprint": "918a398c923c0892",
+      "risk": 9.8
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-140009",
+      "category": "dependency",
+      "severity": "high",
+      "location": "package-lock.json:ws@8.21.0",
+      "cve": "CVE-2026-140009",
+      "fingerprint": "1952e8ef58cb9d84",
+      "risk": 9.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "category": "code",
+      "severity": "high",
+      "location": "data/static/codefixes/dbSchemaChallenge_1.ts:5",
+      "cve": null,
+      "fingerprint": "abd6b27945eac873",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "category": "code",
+      "severity": "high",
+      "location": "data/static/codefixes/dbSchemaChallenge_3.ts:11",
+      "cve": null,
+      "fingerprint": "1e2867c105395c5b",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "category": "code",
+      "severity": "high",
+      "location": "data/static/codefixes/unionSqlInjectionChallenge_1.ts:6",
+      "cve": null,
+      "fingerprint": "b9a181d50fb8481e",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "category": "code",
+      "severity": "high",
+      "location": "data/static/codefixes/unionSqlInjectionChallenge_3.ts:10",
+      "cve": null,
+      "fingerprint": "739bb698387a9f50",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "category": "code",
+      "severity": "high",
+      "location": "routes/login.ts:34",
+      "cve": null,
+      "fingerprint": "578dd151a0e8384b",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection",
+      "category": "code",
+      "severity": "high",
+      "location": "routes/search.ts:23",
+      "cve": null,
+      "fingerprint": "936abd0c0ea10924",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.lang.security.audit.code-string-concat.code-string-concat",
+      "category": "code",
+      "severity": "high",
+      "location": "routes/userProfile.ts:65",
+      "cve": null,
+      "fingerprint": "3e6bd37e2d0c4572",
+      "risk": 8.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-110180",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:fast-uri@3.1.8",
+      "cve": "CVE-2026-110180",
+      "fingerprint": "c38efd7e8731ea8c",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-110306",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:fast-uri@3.1.8",
+      "cve": "CVE-2026-110306",
+      "fingerprint": "52bb5f69efb089da",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-112943",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:vite@8.3.0",
+      "cve": "CVE-2026-112943",
+      "fingerprint": "db93298becfacfa4",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-112944",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:vite@8.3.0",
+      "cve": "CVE-2026-112944",
+      "fingerprint": "147c2cb5354e43d6",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-112946",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:vite@8.3.0",
+      "cve": "CVE-2026-112946",
+      "fingerprint": "0d6e7e67803a8011",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-112947",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:vite@8.3.0",
+      "cve": "CVE-2026-112947",
+      "fingerprint": "c327de69da4c1b2e",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-45736",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "frontend/package-lock.json:ws@8.18.0",
+      "cve": "CVE-2026-45736",
+      "fingerprint": "7d816f1bc992813c",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-74866",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:@fastify/busboy@2.1.1",
+      "cve": "CVE-2026-74866",
+      "fingerprint": "52a46da7c2fb3416",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "GHSA-rvg8-pwq2-xj7q",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:base64url@0.0.6",
+      "cve": null,
+      "fingerprint": "a5425ca5983144e8",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-126345",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:basic-ftp@5.3.1",
+      "cve": "CVE-2026-126345",
+      "fingerprint": "6030f8c52fd012ba",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-126346",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:basic-ftp@5.3.1",
+      "cve": "CVE-2026-126346",
+      "fingerprint": "d29a9af5aad3f157",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-102277",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:brace-expansion@1.1.18",
+      "cve": "CVE-2026-102277",
+      "fingerprint": "229f0852b43bb326",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-31808",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:file-type@16.5.4",
+      "cve": "CVE-2026-31808",
+      "fingerprint": "9be40eeec9118cb5",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-106444",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:handlebars@4.7.9",
+      "cve": "CVE-2026-106444",
+      "fingerprint": "c2aa21f86ea2d5fc",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2021-32822",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:hbs@4.2.1",
+      "cve": "CVE-2021-32822",
+      "fingerprint": "b8ec3fabbf74382c",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-101910",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:ip-address@10.4.0",
+      "cve": "CVE-2026-101910",
+      "fingerprint": "f3b6bcaa8270447a",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-101911",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:ip-address@10.4.0",
+      "cve": "CVE-2026-101911",
+      "fingerprint": "a4f1c1c8af6f2839",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-101912",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:ip-address@10.4.0",
+      "cve": "CVE-2026-101912",
+      "fingerprint": "1b942bb7ed487f6c",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-101913",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:ip-address@10.4.0",
+      "cve": "CVE-2026-101913",
+      "fingerprint": "71bb9111879e8691",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-111997",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:ip-address@10.4.0",
+      "cve": "CVE-2026-111997",
+      "fingerprint": "7046890b42fdec0c",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-23540",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:jsonwebtoken@0.1.0",
+      "cve": "CVE-2022-23540",
+      "fingerprint": "6ce685f038102261",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-23541",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:jsonwebtoken@0.1.0",
+      "cve": "CVE-2022-23541",
+      "fingerprint": "654bd5fea87f2d32",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-23540",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:jsonwebtoken@0.4.0",
+      "cve": "CVE-2022-23540",
+      "fingerprint": "dbbf395a94b0979d",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2022-23541",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:jsonwebtoken@0.4.0",
+      "cve": "CVE-2022-23541",
+      "fingerprint": "e68bfa9326a546e1",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2016-4055",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:moment@2.0.0",
+      "cve": "CVE-2016-4055",
+      "fingerprint": "18a2188f6197d00c",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-17495",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:moment@2.30.1",
+      "cve": "CVE-2026-17495",
+      "fingerprint": "3ec445c1b6b6b029",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-15603",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:morgan@1.11.0",
+      "cve": "CVE-2026-15603",
+      "fingerprint": "21c94fef318285c5",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-87859",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:morgan@1.11.0",
+      "cve": "CVE-2026-87859",
+      "fingerprint": "0c66bb83db16daf5",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2021-23771",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:notevil@1.3.3",
+      "cve": "CVE-2021-23771",
+      "fingerprint": "311ea0a18a3b383b",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-110816",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:qs@6.15.3",
+      "cve": "CVE-2026-110816",
+      "fingerprint": "6b294077d594e91d",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-82417",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:qs@6.15.3",
+      "cve": "CVE-2026-82417",
+      "fingerprint": "3785a20cfc094e94",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-82562",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:qs@6.15.3",
+      "cve": "CVE-2026-82562",
+      "fingerprint": "646fcfe854a262a6",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2016-1000237",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2016-1000237",
+      "fingerprint": "78171c3f14ab0413",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2017-16016",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2017-16016",
+      "fingerprint": "86b4bdfe7e2499f0",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2019-25225",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2019-25225",
+      "fingerprint": "a5db1af471e1e602",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2021-26539",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2021-26539",
+      "fingerprint": "c3d2b757d56cc65a",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2021-26540",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2021-26540",
+      "fingerprint": "25544aecb57f4030",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2024-21501",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2024-21501",
+      "fingerprint": "243070eefe728022",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-113654",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2026-113654",
+      "fingerprint": "1682461ccca2e673",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-113661",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2026-113661",
+      "fingerprint": "dc6839f3a52e456f",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-63670",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": "CVE-2026-63670",
+      "fingerprint": "7eaaf0924d802053",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "NSWG-ECO-154",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:sanitize-html@1.4.2",
+      "cve": null,
+      "fingerprint": "07443ec0fc75cf3e",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-53655",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-53655",
+      "fingerprint": "58ef06a0d798bfa2",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-59871",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-59871",
+      "fingerprint": "3b7a554d51885535",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-59875",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:tar@6.2.1",
+      "cve": "CVE-2026-59875",
+      "fingerprint": "1b144de10f9a6096",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-109932",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-109932",
+      "fingerprint": "b977318213420596",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-15157",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-15157",
+      "fingerprint": "a2fe5de64b30c29d",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-1525",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-1525",
+      "fingerprint": "051470ae8b10406d",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-1527",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-1527",
+      "fingerprint": "1b61841dbf35ccaf",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-16728",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-16728",
+      "fingerprint": "892a0231d4dde5df",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-16729",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-16729",
+      "fingerprint": "644c73f73efccbc3",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-22036",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-22036",
+      "fingerprint": "0ac846430fd86a39",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-9679",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-9679",
+      "fingerprint": "be88edb65bb9bf64",
+      "risk": 5.6
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-41907",
+      "category": "dependency",
+      "severity": "medium",
+      "location": "package-lock.json:uuid@8.3.2",
+      "cve": "CVE-2026-41907",
+      "fingerprint": "279811009b5914c6",
+      "risk": 5.6
+    },
+    {
+      "tool": "zap",
+      "rule": "10038-1",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000",
+      "cve": null,
+      "fingerprint": "d22395c76cc01693",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10038-1",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/ftp",
+      "cve": null,
+      "fingerprint": "3fb2149d27c8b506",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10038-1",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/ftp/coupons_2013.md.bak",
+      "cve": null,
+      "fingerprint": "7b9eb3986ca03a01",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10038-1",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/ftp/encrypt.pyc",
+      "cve": null,
+      "fingerprint": "fff85145c5429001",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10038-1",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/sitemap.xml",
+      "cve": null,
+      "fingerprint": "b21ba6200d534ed2",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10098",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/assets/public/favicon_js.ico",
+      "cve": null,
+      "fingerprint": "8c439a39ffd5375b",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10098",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/chunk-DBPdFzgj.js",
+      "cve": null,
+      "fingerprint": "55494a2c447aa2d6",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10098",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/robots.txt",
+      "cve": null,
+      "fingerprint": "378712c74bacdad4",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10098",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/rolldown-runtime-BoHGiXSq.js",
+      "cve": null,
+      "fingerprint": "17844c5f1741707f",
+      "risk": 5.2
+    },
+    {
+      "tool": "zap",
+      "rule": "10098",
+      "category": "dynamic",
+      "severity": "medium",
+      "location": "http://juice-shop:3000/styles.css",
+      "cve": null,
+      "fingerprint": "263aa503104341e4",
+      "risk": 5.2
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.jsonwebtoken.security.jwt-hardcode.hardcoded-jwt-secret",
+      "category": "code",
+      "severity": "medium",
+      "location": "lib/insecurity.ts:54",
+      "cve": null,
+      "fingerprint": "fca740fd795a62af",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "category": "code",
+      "severity": "medium",
+      "location": "routes/fileServer.ts:32",
+      "cve": null,
+      "fingerprint": "cd7ed5da2142c6ef",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "category": "code",
+      "severity": "medium",
+      "location": "routes/keyServer.ts:14",
+      "cve": null,
+      "fingerprint": "892a645c7137c29d",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "category": "code",
+      "severity": "medium",
+      "location": "routes/logfileServer.ts:14",
+      "cve": null,
+      "fingerprint": "50f2f1548cc72c89",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-res-sendfile.express-res-sendfile",
+      "category": "code",
+      "severity": "medium",
+      "location": "routes/quarantineServer.ts:14",
+      "cve": null,
+      "fingerprint": "375a42430864e54d",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-open-redirect.express-open-redirect",
+      "category": "code",
+      "severity": "medium",
+      "location": "routes/redirect.ts:18",
+      "cve": null,
+      "fingerprint": "2e07822155a0afc4",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "category": "code",
+      "severity": "medium",
+      "location": "server.ts:271",
+      "cve": null,
+      "fingerprint": "89104c01574a0d2e",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "category": "code",
+      "severity": "medium",
+      "location": "server.ts:292",
+      "cve": null,
+      "fingerprint": "a0e45f39d739a12e",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "category": "code",
+      "severity": "medium",
+      "location": "server.ts:296",
+      "cve": null,
+      "fingerprint": "9ea0933baa648bb8",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "category": "code",
+      "severity": "medium",
+      "location": "server.ts:300",
+      "cve": null,
+      "fingerprint": "6e110dc92b338552",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "javascript.express.security.audit.express-check-directory-listing.express-check-directory-listing",
+      "category": "code",
+      "severity": "medium",
+      "location": "server.ts:304",
+      "cve": null,
+      "fingerprint": "0af1ef4a56e93ab1",
+      "risk": 4.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3006",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "Dockerfile:23",
+      "cve": null,
+      "fingerprint": "da76d3166963b3eb",
+      "risk": 3.2
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2025-14505",
+      "category": "dependency",
+      "severity": "low",
+      "location": "frontend/package-lock.json:elliptic@6.6.1",
+      "cve": "CVE-2025-14505",
+      "fingerprint": "e93159ee6d9d47b3",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-110095",
+      "category": "dependency",
+      "severity": "low",
+      "location": "frontend/package-lock.json:fast-uri@3.1.8",
+      "cve": "CVE-2026-110095",
+      "fingerprint": "bb1d003f6fd416b7",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-110725",
+      "category": "dependency",
+      "severity": "low",
+      "location": "frontend/package-lock.json:fast-uri@3.1.8",
+      "cve": "CVE-2026-110725",
+      "fingerprint": "85a614185e4c5c5a",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-112945",
+      "category": "dependency",
+      "severity": "low",
+      "location": "frontend/package-lock.json:vite@8.3.0",
+      "cve": "CVE-2026-112945",
+      "fingerprint": "775ffbca12fabf2b",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-3449",
+      "category": "dependency",
+      "severity": "low",
+      "location": "package-lock.json:@tootallnate/once@1.1.2",
+      "cve": "CVE-2026-3449",
+      "fingerprint": "3b6ef150fd53825e",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2018-3721",
+      "category": "dependency",
+      "severity": "low",
+      "location": "package-lock.json:lodash@2.4.2",
+      "cve": "CVE-2018-3721",
+      "fingerprint": "0d4544b0ca2f4420",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2025-57349",
+      "category": "dependency",
+      "severity": "low",
+      "location": "package-lock.json:messageformat@2.3.0",
+      "cve": "CVE-2025-57349",
+      "fingerprint": "f0f1f0b666f9ccb9",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-11525",
+      "category": "dependency",
+      "severity": "low",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-11525",
+      "fingerprint": "58ad7b0b0b1e7891",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-18540",
+      "category": "dependency",
+      "severity": "low",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-18540",
+      "fingerprint": "2822c46ffbc3390a",
+      "risk": 1.4
+    },
+    {
+      "tool": "trivy",
+      "rule": "CVE-2026-6733",
+      "category": "dependency",
+      "severity": "low",
+      "location": "package-lock.json:undici@5.29.0",
+      "cve": "CVE-2026-6733",
+      "fingerprint": "d8832108cfa1ea53",
+      "risk": 1.4
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-2",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000 [Cross-Origin-Embedder-Policy]",
+      "cve": null,
+      "fingerprint": "6767379e8c6d74ff",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-2",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/ [Cross-Origin-Embedder-Policy]",
+      "cve": null,
+      "fingerprint": "83ef5765ba888dd3",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-2",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/ftp [Cross-Origin-Embedder-Policy]",
+      "cve": null,
+      "fingerprint": "dbc89c52d4b9d647",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-2",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/juice-shop/node_modules/express/lib/router/index.js:365:14 [Cross-Origin-Embedder-Policy]",
+      "cve": null,
+      "fingerprint": "fe1d4da32c70f334",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-2",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/sitemap.xml [Cross-Origin-Embedder-Policy]",
+      "cve": null,
+      "fingerprint": "de53268d7cc5a919",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-3",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000 [Cross-Origin-Opener-Policy]",
+      "cve": null,
+      "fingerprint": "4b356c3390892044",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-3",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/ [Cross-Origin-Opener-Policy]",
+      "cve": null,
+      "fingerprint": "5a69ec8ebf9e04eb",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-3",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/ftp [Cross-Origin-Opener-Policy]",
+      "cve": null,
+      "fingerprint": "17c0a9108f12042b",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-3",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/juice-shop/node_modules/express/lib/router/index.js:365:14 [Cross-Origin-Opener-Policy]",
+      "cve": null,
+      "fingerprint": "0386023d0a52b610",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "90004-3",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/sitemap.xml [Cross-Origin-Opener-Policy]",
+      "cve": null,
+      "fingerprint": "c0805bdb2940d6fd",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "10110",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/chunk-ChpS9ZCw.js",
+      "cve": null,
+      "fingerprint": "ae0c060191441140",
+      "risk": 1.3
+    },
+    {
+      "tool": "zap",
+      "rule": "10110",
+      "category": "dynamic",
+      "severity": "low",
+      "location": "http://juice-shop:3000/main.js",
+      "cve": null,
+      "fingerprint": "bf0a6a1fb7851a04",
+      "risk": 1.3
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:6",
+      "cve": null,
+      "fingerprint": "108f1890a3156e82",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:7",
+      "cve": null,
+      "fingerprint": "518d6ecf836072f1",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:8",
+      "cve": null,
+      "fingerprint": "117d00df6c3b2c37",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:9",
+      "cve": null,
+      "fingerprint": "050a92d9b933d101",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:10",
+      "cve": null,
+      "fingerprint": "9f17e9ee30d4d6d7",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:11",
+      "cve": null,
+      "fingerprint": "d402ba8128e63e70",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:12",
+      "cve": null,
+      "fingerprint": "a413132fd2948ca0",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:13",
+      "cve": null,
+      "fingerprint": "83afc389bfa7669a",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:14",
+      "cve": null,
+      "fingerprint": "0f10687fc00b04de",
+      "risk": 0.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3059",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:21",
+      "cve": null,
+      "fingerprint": "c4ae1d6693b88f15",
+      "risk": 0.8
+    },
+    {
+      "tool": "zap",
+      "rule": "10109",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000",
+      "cve": null,
+      "fingerprint": "71c67378ff28d724",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10109",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/",
+      "cve": null,
+      "fingerprint": "c7cd9bd681e74679",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10109",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/juice-shop/node_modules/express/lib/router/index.js:376:14",
+      "cve": null,
+      "fingerprint": "71ab3eced08b2082",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10109",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/juice-shop/node_modules/express/lib/router/layer.js:95:5",
+      "cve": null,
+      "fingerprint": "f96751f03eb0c583",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10109",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/sitemap.xml",
+      "cve": null,
+      "fingerprint": "9ef1fb33231d6139",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-1",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/ftp/coupons_2013.md.bak",
+      "cve": null,
+      "fingerprint": "bca4a851418b1953",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-3",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/ftp",
+      "cve": null,
+      "fingerprint": "665fe19f26a1a6a7",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-3",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/robots.txt",
+      "cve": null,
+      "fingerprint": "a52a23bfa72c290f",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-2",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000",
+      "cve": null,
+      "fingerprint": "3d27ac4a56c19b76",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-2",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/chunk-DBPdFzgj.js",
+      "cve": null,
+      "fingerprint": "1ad8cbda33ee1c08",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-2",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/polyfills.js",
+      "cve": null,
+      "fingerprint": "b9f00dc3bd31bdc2",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-2",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/rolldown-runtime-BoHGiXSq.js",
+      "cve": null,
+      "fingerprint": "6442ce474aa4e059",
+      "risk": 0.0
+    },
+    {
+      "tool": "zap",
+      "rule": "10049-2",
+      "category": "dynamic",
+      "severity": "info",
+      "location": "http://juice-shop:3000/styles.css",
+      "cve": null,
+      "fingerprint": "5a7ed4fd8bec5f58",
+      "risk": 0.0
+    }
+  ],
+  "failures": [],
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "10 critical finding(s), limit is 1",
+      "132 high finding(s), limit is 5",
+      "secret detected"
+    ]
+  },
+  "duplicates_removed": 1,
+  "stats": [
+    {
+      "scanner": "gitleaks",
+      "findings": 75,
+      "seconds": 16.51,
+      "ok": true
+    },
+    {
+      "scanner": "trivy",
+      "findings": 125,
+      "seconds": 136.93,
+      "ok": true
+    },
+    {
+      "scanner": "semgrep",
+      "findings": 18,
+      "seconds": 152.3,
+      "ok": true
+    },
+    {
+      "scanner": "hadolint",
+      "findings": 11,
+      "seconds": 0.95,
+      "ok": true
+    },
+    {
+      "scanner": "zap",
+      "findings": 35,
+      "seconds": 74.61,
+      "ok": true
+    }
+  ],
+  "total_seconds": 381.3
+}

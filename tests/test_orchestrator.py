@@ -54,3 +54,19 @@ def test_gate_is_applied_to_findings():
 
 def test_discover_finds_gitleaks():
     assert "gitleaks" in discover()
+
+
+def test_broken_plugin_does_not_stop_discovery(monkeypatch):
+    import importlib
+
+    real = importlib.import_module
+
+    def fake(name, *args, **kwargs):
+        if name == "plugins.zap":
+            raise SyntaxError("broken on purpose")
+        return real(name, *args, **kwargs)
+
+    monkeypatch.setattr(importlib, "import_module", fake)
+    found = discover()
+    assert "gitleaks" in found
+    assert "zap" not in found

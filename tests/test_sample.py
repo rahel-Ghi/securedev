@@ -37,3 +37,9 @@ def test_smaller_sample_is_part_of_bigger_sample():
     small = draw_sample(findings, 5, 42)
     big = draw_sample(findings, 10, 42)
     assert big[:5] == small
+
+
+def test_no_judged_rows_gives_full_range():
+    r = score([{"tool": "zap", "verdict": "unsure"}])["zap"]
+    assert r["precision"] is None
+    assert r["range95"] == [0.0, 1.0]

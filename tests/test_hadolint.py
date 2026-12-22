@@ -35,3 +35,21 @@ def test_empty_report():
 
 def test_no_dockerfile_means_nothing_to_scan(tmp_path):
     assert HadolintScanner().run(str(tmp_path)) == "[]"
+
+
+def test_finds_dockerfiles_in_subfolders(monkeypatch, tmp_path):
+    import subprocess
+
+    (tmp_path / "Dockerfile").write_text("FROM python\n")
+    (tmp_path / "infra").mkdir()
+    (tmp_path / "infra" / "Dockerfile").write_text("FROM python\n")
+    captured = {}
+
+    def fake(cmd, **kwargs):
+        captured["cmd"] = cmd
+        return subprocess.CompletedProcess(cmd, 0, "[]", "")
+
+    monkeypatch.setattr(subprocess, "run", fake)
+    HadolintScanner().run(str(tmp_path))
+    assert "/work/Dockerfile" in captured["cmd"]
+    assert "/work/infra/Dockerfile" in captured["cmd"]

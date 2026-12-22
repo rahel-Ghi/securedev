@@ -1,0 +1,18 @@
+{
+  "findings": [],
+  "failures": [],
+  "gate": {
+    "passed": true,
+    "reasons": []
+  },
+  "duplicates_removed": 0,
+  "stats": [
+    {
+      "scanner": "gitleaks",
+      "findings": 0,
+      "seconds": 1.72,
+      "ok": true
+    }
+  ],
+  "total_seconds": 1.76
+}

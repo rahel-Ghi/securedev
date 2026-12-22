@@ -30,3 +30,7 @@ The scanners run one after another, so the total is the sum of the tools.
 - Semgrep time fell with each run (145, 120, 105 s), probably a warm-up effect (cached rules and images).
 - Zap finding counts varied between runs (33, 34, 35); all other tools gave identical counts.
 - E3 on this target: 265 findings before deduplication, 264 after (1 duplicate removed, a gitleaks finding).
+- These timings were measured before two later fixes. Trivy now runs with `--scanners vuln`
+  (it previously also searched for secrets, whose results were never used), so its time
+  would now be lower. Hadolint now checks all three Juice Shop Dockerfiles instead of only
+  the root one: 16 findings instead of 11, in 1.34 s (`docs/results/juiceshop-hadolint.json`).

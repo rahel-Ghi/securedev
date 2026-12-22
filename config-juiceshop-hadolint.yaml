@@ -1,0 +1,7 @@
+# Re-run of Hadolint only, after the fix that checks all Dockerfiles (not just the root one)
+scanners:
+  hadolint: {enabled: true}
+
+gate:
+  fail_on: {critical: 1, high: 5}
+  fail_on_secret: true

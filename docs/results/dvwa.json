@@ -1,0 +1,530 @@
+{
+  "findings": [
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "vulnerabilities/csrf/help/help.php:54",
+      "cve": null,
+      "fingerprint": "96917fc7fec56da4",
+      "risk": 11.9
+    },
+    {
+      "tool": "gitleaks",
+      "rule": "generic-api-key",
+      "category": "secret",
+      "severity": "high",
+      "location": "external/recaptcha/recaptchalib.php:41",
+      "cve": null,
+      "fingerprint": "4e88384dcdad21ce",
+      "risk": 11.9
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.phpinfo-use.phpinfo-use",
+      "category": "code",
+      "severity": "high",
+      "location": "phpinfo.php:8",
+      "cve": null,
+      "fingerprint": "ad571b87f1c5dfda",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/bac/source/low.php:22",
+      "cve": null,
+      "fingerprint": "d2d2a615f152c6da",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/bac/source/low.php:35",
+      "cve": null,
+      "fingerprint": "b40514e2d674c780",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/bac/source/low.php:79",
+      "cve": null,
+      "fingerprint": "59fb0d7cfe33c1eb",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/bac/source/medium.php:21",
+      "cve": null,
+      "fingerprint": "d7c635a851da64a0",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/bac/source/medium.php:28",
+      "cve": null,
+      "fingerprint": "a60425346dac2470",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/bac/source/medium.php:71",
+      "cve": null,
+      "fingerprint": "462683974147984c",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/brute/source/low.php:12",
+      "cve": null,
+      "fingerprint": "a65c85e41100e98c",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.echoed-request.echoed-request",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/csp/source/jsonp.php:12",
+      "cve": null,
+      "fingerprint": "bb5d4c7aaaf352d1",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/high.php:26",
+      "cve": null,
+      "fingerprint": "a81c26fc60e2a0f3",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/high.php:30",
+      "cve": null,
+      "fingerprint": "bd46d0e79c043deb",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/impossible.php:22",
+      "cve": null,
+      "fingerprint": "fbf730df2bfe17b7",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/impossible.php:26",
+      "cve": null,
+      "fingerprint": "02c06ff50bde6e7b",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/low.php:10",
+      "cve": null,
+      "fingerprint": "a87d9d95c1a7b29a",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/low.php:14",
+      "cve": null,
+      "fingerprint": "5b5894a003a547a7",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/medium.php:19",
+      "cve": null,
+      "fingerprint": "3936d07f59563377",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/exec/source/medium.php:23",
+      "cve": null,
+      "fingerprint": "a1a06138272ace57",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli/source/low.php:10",
+      "cve": null,
+      "fingerprint": "5dd5e6e32ea43a47",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli/source/low.php:31",
+      "cve": null,
+      "fingerprint": "1b238e0825784c5f",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli_blind/source/high.php:11",
+      "cve": null,
+      "fingerprint": "d3a33e375c0842f8",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli_blind/source/high.php:33",
+      "cve": null,
+      "fingerprint": "1988144c937ecf2e",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli_blind/source/low.php:11",
+      "cve": null,
+      "fingerprint": "a01dd6b33a76065b",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli_blind/source/low.php:32",
+      "cve": null,
+      "fingerprint": "005775461e826a65",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-sql-string.tainted-sql-string",
+      "category": "code",
+      "severity": "high",
+      "location": "vulnerabilities/sqli_blind/source/medium.php:34",
+      "cve": null,
+      "fingerprint": "03e7e845c164079d",
+      "risk": 8.4
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "instructions.php:26",
+      "cve": null,
+      "fingerprint": "0135bb3ca7cebdcf",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/api/src/HealthController.php:88",
+      "cve": null,
+      "fingerprint": "55c7a6945e5b0839",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/high.php:26",
+      "cve": null,
+      "fingerprint": "81ea25710b2c3471",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/high.php:30",
+      "cve": null,
+      "fingerprint": "0944b9249fdc11ae",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/impossible.php:22",
+      "cve": null,
+      "fingerprint": "a31336c8c70071bf",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/impossible.php:26",
+      "cve": null,
+      "fingerprint": "2bd679612ecacb97",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/low.php:10",
+      "cve": null,
+      "fingerprint": "5421a93fd16cf698",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/low.php:14",
+      "cve": null,
+      "fingerprint": "757ab78eb9c46799",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/medium.php:19",
+      "cve": null,
+      "fingerprint": "9013ab0e143c89ba",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-exec.tainted-exec",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/exec/source/medium.php:23",
+      "cve": null,
+      "fingerprint": "f046930f5a33e6cd",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/fi/source/high.php:7",
+      "cve": null,
+      "fingerprint": "5d33f62d36df1d8b",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_help.php:20",
+      "cve": null,
+      "fingerprint": "ba6205b9e797d184",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_help.php:22",
+      "cve": null,
+      "fingerprint": "0ddb8ad710f92660",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source.php:63",
+      "cve": null,
+      "fingerprint": "072e70b7fd2205bf",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source.php:67",
+      "cve": null,
+      "fingerprint": "f49bc5f41b02e565",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source.php:68",
+      "cve": null,
+      "fingerprint": "a8d62ff6000d8ba3",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source_all.php:14",
+      "cve": null,
+      "fingerprint": "3fa012327ba825f2",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source_all.php:18",
+      "cve": null,
+      "fingerprint": "d04f931a24a6385e",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source_all.php:22",
+      "cve": null,
+      "fingerprint": "766079a1acec542d",
+      "risk": 4.8
+    },
+    {
+      "tool": "semgrep",
+      "rule": "php.lang.security.injection.tainted-filename.tainted-filename",
+      "category": "code",
+      "severity": "medium",
+      "location": "vulnerabilities/view_source_all.php:26",
+      "cve": null,
+      "fingerprint": "a688f89fd4863491",
+      "risk": 4.8
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3008",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "Dockerfile:10",
+      "cve": null,
+      "fingerprint": "e80e3c7d64052a5b",
+      "risk": 3.2
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3003",
+      "category": "dockerfile",
+      "severity": "medium",
+      "location": "Dockerfile:24",
+      "cve": null,
+      "fingerprint": "09424ed7f46452a5",
+      "risk": 3.2
+    },
+    {
+      "tool": "hadolint",
+      "rule": "DL3015",
+      "category": "dockerfile",
+      "severity": "low",
+      "location": "Dockerfile:10",
+      "cve": null,
+      "fingerprint": "42921d76910b4824",
+      "risk": 0.8
+    }
+  ],
+  "failures": [],
+  "gate": {
+    "passed": false,
+    "reasons": [
+      "26 high finding(s), limit is 5",
+      "secret detected"
+    ]
+  },
+  "duplicates_removed": 0,
+  "stats": [
+    {
+      "scanner": "gitleaks",
+      "findings": 2,
+      "seconds": 9.7,
+      "ok": true
+    },
+    {
+      "scanner": "trivy",
+      "findings": 0,
+      "seconds": 17.51,
+      "ok": true
+    },
+    {
+      "scanner": "semgrep",
+      "findings": 44,
+      "seconds": 32.13,
+      "ok": true
+    },
+    {
+      "scanner": "hadolint",
+      "findings": 3,
+      "seconds": 0.97,
+      "ok": true
+    }
+  ],
+  "total_seconds": 60.32
+}

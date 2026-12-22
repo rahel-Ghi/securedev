@@ -1,0 +1,230 @@
+{
+  "in_scope": 13,
+  "out_of_scope": 6,
+  "detected_any": 5,
+  "items": [
+    {
+      "id": "sqli",
+      "file": "vulnerabilities/sqli/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "sqli-blind",
+      "file": "vulnerabilities/sqli_blind/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "xss-dom",
+      "file": "vulnerabilities/xss_d/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "xss-reflected",
+      "file": "vulnerabilities/xss_r/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "xss-stored",
+      "file": "vulnerabilities/xss_s/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "command-exec",
+      "file": "vulnerabilities/exec/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "file-inclusion",
+      "file": "vulnerabilities/fi/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "file-upload",
+      "file": "vulnerabilities/upload/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "open-redirect",
+      "file": "vulnerabilities/open_redirect/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "cryptography",
+      "file": "vulnerabilities/cryptography/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "weak-id",
+      "file": "vulnerabilities/weak_id/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "auth-bypass",
+      "file": "vulnerabilities/authbypass/",
+      "line": null,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "broken-access",
+      "file": "vulnerabilities/bac/",
+      "line": null,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "brute-force",
+      "file": "vulnerabilities/brute/",
+      "line": null,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "captcha",
+      "file": "vulnerabilities/captcha/",
+      "line": null,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "csp-bypass",
+      "file": "vulnerabilities/csp/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": [
+        "semgrep"
+      ]
+    },
+    {
+      "id": "csrf",
+      "file": "vulnerabilities/csrf/",
+      "line": null,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    },
+    {
+      "id": "javascript",
+      "file": "vulnerabilities/javascript/",
+      "line": null,
+      "source": "official",
+      "in_scope": true,
+      "classes": [
+        "code"
+      ],
+      "detected_by": []
+    },
+    {
+      "id": "api",
+      "file": "vulnerabilities/api/",
+      "line": null,
+      "source": "official",
+      "in_scope": false,
+      "classes": [],
+      "detected_by": []
+    }
+  ],
+  "per_tool": {
+    "semgrep": {
+      "eligible": 13,
+      "detected": 5,
+      "missed": [
+        "xss-dom",
+        "xss-reflected",
+        "xss-stored",
+        "file-upload",
+        "open-redirect",
+        "cryptography",
+        "weak-id",
+        "javascript"
+      ]
+    }
+  }
+}
