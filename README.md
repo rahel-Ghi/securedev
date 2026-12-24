@@ -72,7 +72,7 @@ What I scanned:
 
 - Juice Shop v20.5.0
 - DVWA commit `502ac150ce37c20ca6e04cab7c5ca959f315f2d0`
-- My own project (the Spark resume-clustering script), commit `dcb0572a1affaf53321a1dc485786092fe4da8b3`
+- My own project (the Spark resume-clustering script): `examples/cv-project/resume_clustering.py` in this repository, SHA-256 `cd84630db06502af8a769c53b987a994d11d0df77ef8d93a70d3d63ebbe8c2c2` (the exact file that was scanned; the resume data it reads is not included)
 - SECUREDEV itself (extra self-scan), commit `2c0b91642b6dd7490927b4e4071afaa37c7363ad`
 
 ### Limits of the results
