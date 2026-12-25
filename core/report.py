@@ -6,6 +6,7 @@ from jinja2 import Environment
 
 from core.orchestrator import RunResult
 from core.summary import summarize
+
 SEVERITY_ORDER = ["critical", "high", "medium", "low", "info"]
 
 HTML_TEMPLATE = """<!doctype html>

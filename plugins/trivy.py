@@ -5,8 +5,7 @@ import tempfile
 from pathlib import Path
 
 from core.finding import Finding, Severity
-from core.plugin import Scanner
-from core.plugin import ScannerError
+from core.plugin import Scanner, ScannerError
 
 IMAGE = "aquasec/trivy:0.76.1"
 
@@ -32,7 +31,7 @@ class TrivyScanner(Scanner):
                 IMAGE, "fs",
                 "--scanners", "vuln",
                 "--format", "json",
-             "--output", "/out/report.json",
+                "--output", "/out/report.json",
                 "--skip-dirs", "/target/.venv",
                 "--skip-dirs", "/target/samples",
                 "--quiet",
@@ -40,8 +39,8 @@ class TrivyScanner(Scanner):
             ]
             try:
                 result = subprocess.run(
-                    cmd, capture_output=True, text=True, 
-                    encoding="utf-8", errors="replace",timeout=timeout,
+                    cmd, capture_output=True, text=True,
+                    encoding="utf-8", errors="replace", timeout=timeout,
                 )
             except subprocess.TimeoutExpired:
                 raise ScannerError(f"trivy timed out after {timeout}s")

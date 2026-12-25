@@ -5,8 +5,7 @@ import tempfile
 from pathlib import Path
 
 from core.finding import Finding, Severity
-from core.plugin import Scanner
-from core.plugin import ScannerError
+from core.plugin import Scanner, ScannerError
 
 IMAGE = "semgrep/semgrep:1.186.0"
 DEFAULT_RULES = ["p/python"]

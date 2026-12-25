@@ -2,7 +2,7 @@ from collections import Counter
 
 from pydantic import BaseModel
 
-from core.finding import Finding, Severity
+from core.finding import Finding
 
 
 class GateResult(BaseModel):
@@ -20,7 +20,7 @@ def evaluate(
 
     for level, limit in limits.items():
         if limit <= 0:
-            continue # 0 means "don't check this level"
+            continue  # 0 means "don't check this level"
         if counts.get(level, 0) >= limit:
             reasons.append(f"{counts[level]} {level} finding(s), fails at {limit}")
 

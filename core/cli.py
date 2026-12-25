@@ -2,9 +2,9 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from core.groundtruth import evaluate, format_truth, load_truth
 
 from core.config import load_config
+from core.groundtruth import evaluate, format_truth, load_truth
 from core.orchestrator import run_scan
 from core.report import write_csv, write_html
 from core.summary import format_table, summarize
@@ -33,7 +33,7 @@ def main(argv=None) -> int:
 
     print(
         f"findings: {len(result.findings)} after deduplication "
-         f"({len(result.findings) + result.duplicates_removed} before), "
+        f"({len(result.findings) + result.duplicates_removed} before), "
         f"duplicates removed: {result.duplicates_removed}, "
         f"failures: {len(result.failures)}"
     )
