@@ -27,11 +27,21 @@ finding format. The core then removes duplicates, ranks the findings by risk, an
 | Core | `report.py`, `summary.py`, `cli.py` | Writes the JSON, CSV and HTML reports, prints the per-tool table, and provides the command line |
 | Core | `groundtruth.py`, `sample.py` | Support for the experiments: comparing with known vulnerabilities (E2) and checking false positives |
 | Plug-ins | `plugins/*.py` | One small file per scanner |
-| Config | `config.yaml`, `config-juiceshop.yaml`, `config-dvwa.yaml`, `config-cv.yaml`, `config-self.yaml` | Which scanners run, and with which options, for each target |
-| Tests | `tests/` | Automatic tests, using real sample output from each tool |
+| Config | `config.yaml`, `config-juiceshop.yaml`, `config-dvwa.yaml`, `config-cv.yaml`, `config-self.yaml`, `config-zap.yaml` | Which scanners run, and with which options, for each target |
+| Config | `config-juiceshop-hadolint.yaml`, `config-cv-gitleaks.yaml` | One-scanner re-runs, made after the Hadolint and gitleaks fixes |
+| Tests | `tests/`, `tests/data/` | Automatic tests, using real sample output from each tool |
 | Experiments | `known/` | The answer keys (written before I compared anything) and my false-positive labels |
+| Own project | `examples/cv-project/` | The Spark resume-clustering script that was scanned as my own project |
 | Design | `docs/ADR-001..003` | Short notes on why I designed it this way |
 | Results | `docs/results/`, `docs/results-e4.md` | The result files and the timing table |
+| Automation | `.github/workflows/securedev.yml` | Runs the tests and a scan on every push (GitHub Actions) |
+| Settings | `pytest.ini`, `.gitleaks.toml`, `.gitignore` | Small settings for the tests, for gitleaks, and for which files git ignores |
+
+Folders you may see on your own computer that are **not** part of the project (they are not in
+this repository): `.venv/` (installed Python libraries), `.pytest_cache/` and `__pycache__/`
+(temporary files made by Python), `results/` (local scan output; the results used in the report
+are copied to `docs/results/`) and `samples/` (downloaded copies of Juice Shop, DVWA and other
+targets to scan, each with its own README).
 
 ## How to run it
 
