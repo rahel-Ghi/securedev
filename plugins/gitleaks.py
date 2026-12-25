@@ -32,8 +32,8 @@ class GitleaksScanner(Scanner):
                 cmd.append("--no-git")  # plain folder: scan the files, not git history
             try:
                 result = subprocess.run(
-                    cmd, capture_output=True, text=True, 
-                    encoding="utf-8", errors="replace",timeout=timeout,
+                    cmd, capture_output=True, text=True,
+                    encoding="utf-8", errors="replace", timeout=timeout,
                 )
             except subprocess.TimeoutExpired:
                 raise ScannerError(f"gitleaks timed out after {timeout}s")

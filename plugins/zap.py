@@ -6,8 +6,7 @@ import tempfile
 from pathlib import Path
 
 from core.finding import Finding, Severity
-from core.plugin import Scanner
-from core.plugin import ScannerError
+from core.plugin import Scanner, ScannerError
 
 IMAGE = "ghcr.io/zaproxy/zaproxy:2.17.1"
 

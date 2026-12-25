@@ -67,4 +67,4 @@ def test_plain_folder_is_scanned_without_git(monkeypatch, tmp_path):
 
     monkeypatch.setattr(subprocess, "run", fake)
     GitleaksScanner().run(str(tmp_path))
-    assert "--no-git" in captured["cmd"]  
+    assert "--no-git" in captured["cmd"]

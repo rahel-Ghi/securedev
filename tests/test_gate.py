@@ -51,4 +51,3 @@ def test_zero_limit_means_not_checked():
     assert evaluate([], {"high": 0}).passed is True
 
 
-  

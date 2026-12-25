@@ -4,8 +4,7 @@ import subprocess
 from pathlib import Path
 
 from core.finding import Finding, Severity
-from core.plugin import Scanner
-from core.plugin import ScannerError
+from core.plugin import Scanner, ScannerError
 
 IMAGE = "hadolint/hadolint:v2.15.1"
 
@@ -39,7 +38,7 @@ class HadolintScanner(Scanner):
         try:
             result = subprocess.run(
                 cmd, capture_output=True, text=True,
-                encoding="utf-8", timeout=timeout,
+                encoding="utf-8", errors="replace", timeout=timeout,
             )
         except subprocess.TimeoutExpired:
             raise ScannerError(f"hadolint timed out after {timeout}s")
