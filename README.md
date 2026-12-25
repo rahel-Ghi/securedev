@@ -52,7 +52,7 @@ fixed version, so you don't have to install the scanners yourself.
 
         python -m core.cli <folder to scan> --config config.yaml --out results\scan.json
 
-   For example, the CV project: `python -m core.cli samples\cv-project --config config-cv.yaml --out results\cv.json`
+   For example, the CV project: `python -m core.cli examples\cv-project --config config-cv.yaml --out results\cv.json`
 
    This prints the number of findings (after and before removing duplicates), the time each scanner took, a summary table, and the gate result. It also writes JSON, CSV and HTML reports next to the `--out` name. Add `--truth <answer key>` to compare the findings with known vulnerabilities.
 
