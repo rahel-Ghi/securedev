@@ -69,14 +69,23 @@ fixed version, so you don't have to install the scanners yourself.
 ## Experiments
 
 I measured the platform on three targets: Juice Shop and DVWA (two practice apps that contain
-vulnerabilities on purpose) and my own project in what i have done (in big data) a small Python script that clusters resumes with,Spark. As an extra check, SECUREDEV also scanned its own code.
+vulnerabilities on purpose) and my own project from my Big Data course: a small Python script that clusters resumes with Spark. As an extra check, SECUREDEV also scanned its own code.
 
 | ID | What I did | Main result | Where to find it |
 |---|---|---|---|
 | E1 | Ran all scanners and counted findings per tool | Juice Shop: 264 findings. DVWA: 49. Own project (CV script): 0. SECUREDEV's own code: 1 | `docs/results/` |
-| E2 | Compared the findings with the known vulnerabilities, and checked 10 findings per tool by hand for false positives |Known weak spots found: Juice Shop 5 of 9 (same file; 3 of 9 at the exact line), DVWA 5 of 13. Precision on the hand-checked findings: Gitleaks 0.50, Semgrep 0.89, Hadolint, Trivy and ZAP 1.0 | `known/`, `docs/results/*.truth.json` |
+| E2 | Compared the findings with the known vulnerabilities, and checked 10 findings per tool by hand for false positives | Known weak spots found: Juice Shop 5 of 9 (same file; 3 of 9 at the exact line), DVWA 5 of 13. Precision on the hand-checked findings: Gitleaks 0.50, Semgrep 0.89, Hadolint, Trivy and ZAP 1.0 | `known/`, `docs/results/*.truth.json` |
 | E3 | Counted findings before and after removing duplicates | Juice Shop 265 to 264, DVWA 49 to 49, own project 0 to 0 | Printed on every scan |
 | E4 | Timed each scanner and the whole pipeline (3 runs) | The full pipeline takes about 290 seconds on Juice Shop (median). Semgrep is the slowest (about 120 s) and Hadolint the fastest (about 1.4 s) | `docs/results-e4.md` |
+
+Notes on the Juice Shop result files:
+
+- The Juice Shop numbers in E1, E3 and E4 come from the first timed run, `docs/results/js-run1.json` (264 findings).
+  `docs/results/juiceshop.json` is a separate full run with 263 findings: Trivy found 125 instead of 128
+  and ZAP found 35 instead of 33. Gitleaks, Semgrep and Hadolint found exactly the same findings in both runs,
+  so the E2 comparison with the answer key gives the same result with either file.
+- These runs used Hadolint on the root Dockerfile only (11 findings). After the Hadolint fix it checks all
+  three Juice Shop Dockerfiles and finds 16 (`docs/results/juiceshop-hadolint.json`).
 
 What I scanned:
 
