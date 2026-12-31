@@ -52,7 +52,7 @@ fixed version, so you don't have to install the scanners yourself.
 
         python -m venv .venv
         .venv\Scripts\Activate.ps1
-        pip install pydantic pyyaml jinja2 pytest     # check this against .github/workflows/securedev.yml
+        pip install pydantic pyyaml jinja2 pytest    
 
 2. Check that the tests pass:
 
