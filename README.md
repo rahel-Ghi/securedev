@@ -91,7 +91,7 @@ What I scanned:
 
 - Juice Shop v20.5.0
 - DVWA commit `502ac150ce37c20ca6e04cab7c5ca959f315f2d0`
-- My own project (the Spark resume-clustering script): `examples/cv-project/resume_clustering.py` in this repository, SHA-256 `cd84630db06502af8a769c53b987a994d11d0df77ef8d93a70d3d63ebbe8c2c2` (the exact file that was scanned; the resume data it reads is not included)
+- My own project (the Spark resume-clustering script): `examples/cv-project/resume_clustering.py` in this repository, SHA-256 `8d0689240a8c56dc13021057fa97a6c0a9b952a85a87f5a691961d3574d88618` as stored on GitHub (the exact file that was scanned; the resume data it reads is not included). A Windows checkout converts the line endings to CRLF, which gives `cd84630db06502af8a769c53b987a994d11d0df77ef8d93a70d3d63ebbe8c2c2` for the same content
 - SECUREDEV itself (extra self-scan), commit `2662b9ea69a2871f04faf023cf4ddf4b4489a925`
 
 ### Limits of the results
